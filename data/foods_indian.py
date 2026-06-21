@@ -1,0 +1,81 @@
+"""
+data/foods_indian.py
+Generates foods_indian.json — Indian food database used by DietEngine.
+Run: python data/foods_indian.py
+"""
+import json, os
+
+FOODS = [
+  # ── BREAKFAST ──
+  {"id":"BF001","name":"Poha","category":"breakfast","region":["north","west","all"],"diet_types":["veg","vegan","jain"],"cal_per_100g":130,"protein":2.5,"carbs":28,"fat":1.5,"serving_size":150,"serving_unit":"g","serving_name":"1 bowl","tags":["light","quick"]},
+  {"id":"BF002","name":"Upma","category":"breakfast","region":["south","west","all"],"diet_types":["veg","vegan"],"cal_per_100g":145,"protein":3.5,"carbs":25,"fat":4,"serving_size":150,"serving_unit":"g","serving_name":"1 bowl","tags":["light","filling"]},
+  {"id":"BF003","name":"Idli","category":"breakfast","region":["south","all"],"diet_types":["veg","vegan"],"cal_per_100g":58,"protein":2,"carbs":12,"fat":0.3,"serving_size":200,"serving_unit":"g","serving_name":"4 idlis","tags":["light","low_cal","probiotic"]},
+  {"id":"BF004","name":"Dosa","category":"breakfast","region":["south","all"],"diet_types":["veg","vegan"],"cal_per_100g":165,"protein":3.5,"carbs":30,"fat":4,"serving_size":100,"serving_unit":"g","serving_name":"1 plain dosa","tags":["filling","probiotic"]},
+  {"id":"BF005","name":"Masala Dosa","category":"breakfast","region":["south","all"],"diet_types":["veg"],"cal_per_100g":195,"protein":4,"carbs":32,"fat":7,"serving_size":150,"serving_unit":"g","serving_name":"1 masala dosa","tags":["filling","spicy"]},
+  {"id":"BF006","name":"Paratha (Plain)","category":"breakfast","region":["north","all"],"diet_types":["veg"],"cal_per_100g":300,"protein":7,"carbs":45,"fat":10,"serving_size":100,"serving_unit":"g","serving_name":"2 parathas","tags":["filling","high_cal"]},
+  {"id":"BF007","name":"Aloo Paratha","category":"breakfast","region":["north","punjab"],"diet_types":["veg"],"cal_per_100g":340,"protein":7,"carbs":50,"fat":12,"serving_size":150,"serving_unit":"g","serving_name":"2 aloo parathas","tags":["filling","heavy"]},
+  {"id":"BF008","name":"Oats Upma","category":"breakfast","region":["all"],"diet_types":["veg","vegan"],"cal_per_100g":135,"protein":4.5,"carbs":24,"fat":3,"serving_size":150,"serving_unit":"g","serving_name":"1 bowl","tags":["healthy","high_fiber","quick"]},
+  {"id":"BF009","name":"Vegetable Omelette","category":"breakfast","region":["all"],"diet_types":["eggetarian","non_veg"],"cal_per_100g":150,"protein":11,"carbs":4,"fat":10,"serving_size":150,"serving_unit":"g","serving_name":"2 egg omelette","tags":["high_protein","quick"]},
+  {"id":"BF010","name":"Boiled Eggs","category":"breakfast","region":["all"],"diet_types":["eggetarian","non_veg"],"cal_per_100g":155,"protein":13,"carbs":1,"fat":11,"serving_size":120,"serving_unit":"g","serving_name":"2 boiled eggs","tags":["high_protein","quick"]},
+  {"id":"BF011","name":"Besan Chilla","category":"breakfast","region":["north","all"],"diet_types":["veg","vegan","jain"],"cal_per_100g":165,"protein":9,"carbs":24,"fat":4,"serving_size":150,"serving_unit":"g","serving_name":"2 chillas","tags":["high_protein","filling"]},
+  {"id":"BF012","name":"Moong Dal Chilla","category":"breakfast","region":["north","all"],"diet_types":["veg","vegan","jain"],"cal_per_100g":170,"protein":11,"carbs":22,"fat":3.5,"serving_size":150,"serving_unit":"g","serving_name":"2 chillas","tags":["high_protein","healthy"]},
+  {"id":"BF013","name":"Banana","category":"breakfast","region":["all"],"diet_types":["veg","vegan","jain"],"cal_per_100g":89,"protein":1.1,"carbs":23,"fat":0.3,"serving_size":120,"serving_unit":"g","serving_name":"1 medium banana","tags":["quick","energy"]},
+  {"id":"BF014","name":"Greek Yogurt (Dahi)","category":"breakfast","region":["all"],"diet_types":["veg"],"cal_per_100g":97,"protein":9,"carbs":6,"fat":5,"serving_size":150,"serving_unit":"g","serving_name":"1 cup dahi","tags":["probiotic","high_protein"]},
+  # ── LUNCH ──
+  {"id":"LU001","name":"Dal Tadka","category":"lunch","region":["north","all"],"diet_types":["veg","vegan","jain"],"cal_per_100g":85,"protein":5.5,"carbs":12,"fat":2.5,"serving_size":200,"serving_unit":"g","serving_name":"1 katori","tags":["protein_rich","filling"]},
+  {"id":"LU002","name":"Rajma","category":"lunch","region":["north","punjab"],"diet_types":["veg","vegan"],"cal_per_100g":120,"protein":8,"carbs":18,"fat":2,"serving_size":200,"serving_unit":"g","serving_name":"1 katori","tags":["high_protein","high_fiber"]},
+  {"id":"LU003","name":"Chana Masala","category":"lunch","region":["north","punjab"],"diet_types":["veg","vegan"],"cal_per_100g":130,"protein":7,"carbs":20,"fat":3,"serving_size":200,"serving_unit":"g","serving_name":"1 katori","tags":["high_protein","spicy"]},
+  {"id":"LU004","name":"Paneer Curry","category":"lunch","region":["north","all"],"diet_types":["veg"],"cal_per_100g":180,"protein":12,"carbs":8,"fat":12,"serving_size":200,"serving_unit":"g","serving_name":"1 katori","tags":["high_protein","calcium"]},
+  {"id":"LU005","name":"Dal Makhani","category":"lunch","region":["north","punjab"],"diet_types":["veg"],"cal_per_100g":150,"protein":8,"carbs":20,"fat":5,"serving_size":200,"serving_unit":"g","serving_name":"1 katori","tags":["protein_rich","creamy"]},
+  {"id":"LU006","name":"Sambar","category":"lunch","region":["south","all"],"diet_types":["veg","vegan"],"cal_per_100g":55,"protein":3.5,"carbs":8,"fat":1.5,"serving_size":200,"serving_unit":"g","serving_name":"1 bowl","tags":["low_cal","probiotic"]},
+  {"id":"LU007","name":"Chicken Curry","category":"lunch","region":["all"],"diet_types":["non_veg"],"cal_per_100g":175,"protein":18,"carbs":5,"fat":10,"serving_size":200,"serving_unit":"g","serving_name":"1 katori","tags":["high_protein","spicy"]},
+  {"id":"LU008","name":"Grilled Chicken","category":"lunch","region":["all"],"diet_types":["non_veg"],"cal_per_100g":165,"protein":31,"carbs":0,"fat":3.6,"serving_size":150,"serving_unit":"g","serving_name":"150g portion","tags":["high_protein","low_fat","gym_food"]},
+  {"id":"LU009","name":"Egg Curry","category":"lunch","region":["all"],"diet_types":["eggetarian","non_veg"],"cal_per_100g":140,"protein":10,"carbs":6,"fat":9,"serving_size":200,"serving_unit":"g","serving_name":"2 eggs in curry","tags":["high_protein","spicy"]},
+  {"id":"LU010","name":"Steamed Rice","category":"lunch","region":["all"],"diet_types":["veg","vegan","jain"],"cal_per_100g":130,"protein":2.5,"carbs":28,"fat":0.3,"serving_size":150,"serving_unit":"g","serving_name":"1 small katori","tags":["staple","energy"]},
+  {"id":"LU011","name":"Brown Rice","category":"lunch","region":["all"],"diet_types":["veg","vegan","jain"],"cal_per_100g":125,"protein":2.7,"carbs":26,"fat":0.9,"serving_size":150,"serving_unit":"g","serving_name":"1 small katori","tags":["healthier","high_fiber"]},
+  {"id":"LU012","name":"Roti / Chapati","category":"lunch","region":["north","all"],"diet_types":["veg","vegan","jain"],"cal_per_100g":297,"protein":8,"carbs":55,"fat":4,"serving_size":120,"serving_unit":"g","serving_name":"2 medium rotis","tags":["staple","filling"]},
+  {"id":"LU013","name":"Multigrain Roti","category":"lunch","region":["north","all"],"diet_types":["veg","vegan","jain"],"cal_per_100g":280,"protein":10,"carbs":50,"fat":4.5,"serving_size":120,"serving_unit":"g","serving_name":"2 medium rotis","tags":["healthy","high_fiber"]},
+  {"id":"LU014","name":"Curd Rice","category":"lunch","region":["south","all"],"diet_types":["veg"],"cal_per_100g":110,"protein":4,"carbs":20,"fat":2.5,"serving_size":200,"serving_unit":"g","serving_name":"1 bowl","tags":["probiotic","light"]},
+  {"id":"LU015","name":"Vegetable Khichdi","category":"lunch","region":["all"],"diet_types":["veg","vegan","jain"],"cal_per_100g":105,"protein":4.5,"carbs":19,"fat":2,"serving_size":200,"serving_unit":"g","serving_name":"1 bowl","tags":["comfort_food","light","balanced"]},
+  # ── DINNER ──
+  {"id":"DI001","name":"Palak Paneer","category":"dinner","region":["north","all"],"diet_types":["veg"],"cal_per_100g":150,"protein":10,"carbs":7,"fat":10,"serving_size":200,"serving_unit":"g","serving_name":"1 katori","tags":["high_protein","iron_rich"]},
+  {"id":"DI002","name":"Chicken Tikka","category":"dinner","region":["north","all"],"diet_types":["non_veg"],"cal_per_100g":190,"protein":28,"carbs":5,"fat":7,"serving_size":150,"serving_unit":"g","serving_name":"150g","tags":["high_protein","grilled","gym_food"]},
+  {"id":"DI003","name":"Fish Curry","category":"dinner","region":["east","south","all"],"diet_types":["non_veg"],"cal_per_100g":140,"protein":18,"carbs":4,"fat":7,"serving_size":200,"serving_unit":"g","serving_name":"1 katori","tags":["high_protein","omega3"]},
+  {"id":"DI004","name":"Paneer Bhurji","category":"dinner","region":["north","all"],"diet_types":["veg"],"cal_per_100g":180,"protein":13,"carbs":5,"fat":13,"serving_size":150,"serving_unit":"g","serving_name":"1 katori","tags":["high_protein","quick"]},
+  {"id":"DI005","name":"Egg Bhurji","category":"dinner","region":["all"],"diet_types":["eggetarian","non_veg"],"cal_per_100g":160,"protein":12,"carbs":3,"fat":12,"serving_size":150,"serving_unit":"g","serving_name":"2 egg bhurji","tags":["high_protein","quick"]},
+  {"id":"DI006","name":"Moong Dal Soup","category":"dinner","region":["all"],"diet_types":["veg","vegan","jain"],"cal_per_100g":65,"protein":5,"carbs":9,"fat":1,"serving_size":250,"serving_unit":"ml","serving_name":"1 bowl soup","tags":["light","protein_rich","weight_loss"]},
+  {"id":"DI007","name":"Chicken Soup","category":"dinner","region":["all"],"diet_types":["non_veg"],"cal_per_100g":45,"protein":7,"carbs":2,"fat":1.5,"serving_size":300,"serving_unit":"ml","serving_name":"1 bowl","tags":["light","high_protein","weight_loss"]},
+  {"id":"DI008","name":"Mixed Vegetable Sabzi","category":"dinner","region":["all"],"diet_types":["veg","vegan","jain"],"cal_per_100g":80,"protein":3,"carbs":12,"fat":3,"serving_size":150,"serving_unit":"g","serving_name":"1 katori","tags":["low_cal","fiber_rich","light"]},
+  {"id":"DI009","name":"Baingan Bharta","category":"dinner","region":["north","punjab"],"diet_types":["veg","vegan"],"cal_per_100g":70,"protein":2.5,"carbs":9,"fat":3,"serving_size":150,"serving_unit":"g","serving_name":"1 katori","tags":["low_cal","light"]},
+  {"id":"DI010","name":"Tuna Salad","category":"dinner","region":["all"],"diet_types":["non_veg"],"cal_per_100g":120,"protein":22,"carbs":2,"fat":3,"serving_size":200,"serving_unit":"g","serving_name":"1 bowl","tags":["high_protein","low_cal","gym_food"]},
+  # ── SNACKS ──
+  {"id":"SN001","name":"Roasted Chana","category":"snack","region":["all"],"diet_types":["veg","vegan","jain"],"cal_per_100g":364,"protein":17,"carbs":56,"fat":5,"serving_size":30,"serving_unit":"g","serving_name":"handful (30g)","tags":["high_protein","high_fiber","gym_snack"]},
+  {"id":"SN002","name":"Sprouts","category":"snack","region":["all"],"diet_types":["veg","vegan","jain"],"cal_per_100g":60,"protein":4.5,"carbs":9,"fat":0.5,"serving_size":100,"serving_unit":"g","serving_name":"1 small bowl","tags":["high_protein","low_cal","superfood"]},
+  {"id":"SN003","name":"Banana + Peanut Butter","category":"snack","region":["all"],"diet_types":["veg","vegan"],"cal_per_100g":210,"protein":5,"carbs":28,"fat":9,"serving_size":160,"serving_unit":"g","serving_name":"1 banana + 1 tbsp PB","tags":["pre_workout","energy"]},
+  {"id":"SN004","name":"Paneer Cubes","category":"snack","region":["all"],"diet_types":["veg"],"cal_per_100g":265,"protein":18,"carbs":3,"fat":20,"serving_size":80,"serving_unit":"g","serving_name":"80g cubes","tags":["high_protein","gym_snack"]},
+  {"id":"SN005","name":"Coconut Water","category":"snack","region":["south","all"],"diet_types":["veg","vegan","jain","fasting"],"cal_per_100g":19,"protein":0.7,"carbs":4,"fat":0.2,"serving_size":250,"serving_unit":"ml","serving_name":"1 glass","tags":["hydration","fasting_food","post_workout"]},
+  {"id":"SN006","name":"Mixed Nuts","category":"snack","region":["all"],"diet_types":["veg","vegan","jain","fasting"],"cal_per_100g":600,"protein":15,"carbs":25,"fat":50,"serving_size":30,"serving_unit":"g","serving_name":"small handful","tags":["healthy_fat","fasting_food","energy_dense"]},
+  {"id":"SN007","name":"Buttermilk (Chaas)","category":"snack","region":["all"],"diet_types":["veg","fasting"],"cal_per_100g":40,"protein":3,"carbs":4.5,"fat":1.5,"serving_size":250,"serving_unit":"ml","serving_name":"1 glass","tags":["probiotic","fasting_food","low_cal"]},
+  {"id":"SN008","name":"Sweet Potato Chaat","category":"snack","region":["north","all"],"diet_types":["veg","vegan","jain","fasting"],"cal_per_100g":90,"protein":2,"carbs":20,"fat":0.5,"serving_size":150,"serving_unit":"g","serving_name":"1 small bowl","tags":["healthy_carb","fasting_food"]},
+  {"id":"SN009","name":"Protein Shake (Whey)","category":"snack","region":["all"],"diet_types":["veg"],"cal_per_100g":380,"protein":75,"carbs":10,"fat":5,"serving_size":35,"serving_unit":"g","serving_name":"1 scoop (35g)","tags":["high_protein","post_workout","gym_food"]},
+  {"id":"SN010","name":"Fruit Bowl","category":"snack","region":["all"],"diet_types":["veg","vegan","jain","fasting"],"cal_per_100g":65,"protein":1,"carbs":15,"fat":0.3,"serving_size":200,"serving_unit":"g","serving_name":"1 mixed fruit bowl","tags":["vitamins","fasting_food","light"]},
+  # ── FASTING-SPECIFIC FOODS ──
+  {"id":"FA001","name":"Sabudana Khichdi","category":"breakfast","region":["west","north","all"],"diet_types":["veg","jain","fasting"],"cal_per_100g":205,"protein":3,"carbs":42,"fat":5,"serving_size":150,"serving_unit":"g","serving_name":"1 bowl","tags":["fasting_food","energy","heavy"]},
+  {"id":"FA002","name":"Kuttu Paratha","category":"breakfast","region":["north","all"],"diet_types":["veg","jain","fasting"],"cal_per_100g":280,"protein":6,"carbs":50,"fat":8,"serving_size":120,"serving_unit":"g","serving_name":"2 parathas","tags":["fasting_food","filling"]},
+  {"id":"FA003","name":"Sama Rice Khichdi","category":"lunch","region":["north","all"],"diet_types":["veg","jain","fasting"],"cal_per_100g":135,"protein":3,"carbs":28,"fat":2,"serving_size":200,"serving_unit":"g","serving_name":"1 bowl","tags":["fasting_food","light","filling"]},
+  {"id":"FA004","name":"Aloo Jeera Fasting","category":"lunch","region":["north","all"],"diet_types":["veg","jain","fasting"],"cal_per_100g":90,"protein":2,"carbs":18,"fat":2.5,"serving_size":200,"serving_unit":"g","serving_name":"1 katori","tags":["fasting_food","light"]},
+  {"id":"FA005","name":"Paneer Tikka Fasting","category":"dinner","region":["all"],"diet_types":["veg","jain","fasting"],"cal_per_100g":220,"protein":14,"carbs":5,"fat":17,"serving_size":150,"serving_unit":"g","serving_name":"150g","tags":["fasting_food","high_protein"]},
+  {"id":"FA006","name":"Makhana Fox Nuts","category":"snack","region":["all"],"diet_types":["veg","vegan","jain","fasting"],"cal_per_100g":347,"protein":9,"carbs":76,"fat":0.1,"serving_size":40,"serving_unit":"g","serving_name":"handful","tags":["fasting_food","crunchy"]},
+  {"id":"FA007","name":"Sweet Potato Halwa","category":"snack","region":["all"],"diet_types":["veg","jain","fasting"],"cal_per_100g":165,"protein":1.5,"carbs":36,"fat":4,"serving_size":150,"serving_unit":"g","serving_name":"1 bowl","tags":["fasting_food","sweet"]},
+  {"id":"FA008","name":"Rajgira Ladoo","category":"snack","region":["all"],"diet_types":["veg","jain","fasting"],"cal_per_100g":420,"protein":8,"carbs":68,"fat":14,"serving_size":60,"serving_unit":"g","serving_name":"2 ladoos","tags":["fasting_food","energy_dense"]},
+  {"id":"FA009","name":"Lauki Sabzi Fasting","category":"dinner","region":["north","all"],"diet_types":["veg","vegan","jain","fasting"],"cal_per_100g":55,"protein":2.5,"carbs":8,"fat":2,"serving_size":200,"serving_unit":"g","serving_name":"1 katori","tags":["fasting_food","low_cal"]},
+  {"id":"FA010","name":"Singhara Halwa","category":"breakfast","region":["north","all"],"diet_types":["veg","jain","fasting"],"cal_per_100g":290,"protein":4,"carbs":55,"fat":7,"serving_size":150,"serving_unit":"g","serving_name":"1 bowl","tags":["fasting_food","filling"]},
+]
+
+out = os.path.join(os.path.dirname(__file__), 'foods_indian.json')
+with open(out, 'w') as f:
+    json.dump(FOODS, f, indent=2)
+print(f"Saved {len(FOODS)} foods to {out}")
+
+if __name__ == '__main__':
+    pass
