@@ -18,10 +18,12 @@ Endpoints:
   POST /api/v2/protocol/generate   -> full day (workout + diet + coach tip)
   POST /api/v2/workout/regenerate  -> workout ONLY (used by the injury button)
   POST /api/v2/diet/generate       -> diet ONLY
+  POST /api/v2/cron/nightly        -> automated 4 AM batch processor
   GET  /api/v2/health              -> health check
 """
-import os, sys
+import os, sys, json, requests
 from flask import Flask, request, jsonify
+from datetime import datetime, timezone
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, BASE)
@@ -37,6 +39,8 @@ REQUIRED_USER_FIELDS = [
     'goal', 'gender', 'age', 'height_cm', 'weight_kg', 'diet_type',
     'activity_level', 'equipment', 'frequency', 'region', 'experience_level',
 ]
+
+CRON_SECRET = "my_super_secret_cron_key_123"
 
 
 def _err(msg, code=400):
@@ -63,34 +67,6 @@ def health():
 
 @app.route('/api/v2/protocol/generate', methods=['POST'])
 def protocol_generate():
-    """
-    Full day generation. Used by:
-      - the nightly 4 AM batch (one call per user)
-      - the app's self-healing fallback (if no plan exists for today)
-
-    Body:
-    {
-      "user": { goal, gender, age, height_cm, weight_kg, diet_type,
-                activity_level, equipment, frequency, region,
-                experience_level, active_injuries: [] },
-      "day_index": 0,
-      "fasting": null,
-      "freshness_context": {
-          "recent_exercise_ids": [],
-          "recent_rotation_groups": {},
-          "recent_food_ids": []
-      },
-      "coach_context": {
-          "is_first_day": false,
-          "current_streak": 7,
-          "streak_just_hit_milestone": true,
-          "protection_token_used": false,
-          "streak_was_reset": false,
-          "yesterday_score": 82,
-          "user_id": "uuid"
-      }
-    }
-    """
     body = request.get_json(silent=True) or {}
     user = body.get('user')
 
@@ -139,18 +115,6 @@ def protocol_generate():
 
 @app.route('/api/v2/workout/regenerate', methods=['POST'])
 def workout_regenerate():
-    """
-    Workout-only regeneration. Used by the injury button on the Workout
-    tab. Diet is intentionally left untouched (an injury doesn't change
-    BMR/TDEE/macros, only exercise eligibility).
-
-    Body:
-    {
-      "user": { ...same as above..., "active_injuries": ["knee"] },
-      "day_index": 0,
-      "freshness_context": { "recent_exercise_ids": [], "recent_rotation_groups": {} }
-    }
-    """
     body = request.get_json(silent=True) or {}
     user = body.get('user')
 
@@ -177,10 +141,6 @@ def workout_regenerate():
 
 @app.route('/api/v2/diet/generate', methods=['POST'])
 def diet_generate():
-    """
-    Diet-only generation (exposed for completeness / a future
-    "regenerate just my diet" feature).
-    """
     body = request.get_json(silent=True) or {}
     user = body.get('user')
 
@@ -201,9 +161,138 @@ def diet_generate():
         return _err(str(e), 500)
 
 
+@app.route('/api/v2/cron/nightly', methods=['POST'])
+def run_nightly_generation():
+    """
+    Automated batch processing route. Iterates over active users, 
+    calculates progression metrics, generates next logical splits, 
+    and saves directly back to the cloud storage layer.
+    """
+    auth_header = request.headers.get('Authorization')
+    if auth_header != f"Bearer {CRON_SECRET}":
+        return _err("Unauthorized Cron Trigger", 401)
+
+    sb_url = os.environ.get("SUPABASE_URL")
+    sb_key = os.environ.get("SUPABASE_SERVICE_ROLE_KEY")
+
+    if not sb_url or not sb_key:
+        return _err("Missing environment keys for cloud sync connection", 500)
+
+    headers = {
+        "apikey": sb_key,
+        "Authorization": f"Bearer {sb_key}",
+        "Content-Type": "application/json",
+        "Prefer": "return=representation"
+    }
+
+    today_str = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    processed_count = 0
+    errors = []
+
+    try:
+        profiles_res = requests.get(f"{sb_url}/rest/v1/profiles?select=*", headers=headers)
+        if not profiles_res.ok:
+            return _err(f"Failed fetching user dataset: {profiles_res.text}", 500)
+        users = profiles_res.json()
+    except Exception as ex:
+        return _err(f"Connection failure during extraction phase: {str(ex)}", 500)
+
+    for user in users:
+        user_id = user.get('id')
+        if not user_id:
+            continue
+
+        try:
+            recent_res = requests.get(
+                f"{sb_url}/rest/v1/user_protocols?user_id=eq.{user_id}&order=generated_at.desc&limit=1",
+                headers=headers
+            )
+            proto_data = recent_res.json() if recent_res.ok else []
+
+            day_index = 0
+            if proto_data and len(proto_data) > 0:
+                last_workout = proto_data[0].get('workout', {})
+                if isinstance(last_workout, str):
+                    last_workout = json.loads(last_workout)
+                if 'workout' in last_workout:
+                    last_workout = last_workout['workout']
+                
+                last_day_index = last_workout.get('day_index', -1)
+                day_index = last_day_index + 1
+
+            exp = user.get('experience_level', 'newbie')
+            if exp not in ('newbie', 'intermediate', 'pro'):
+                exp = 'newbie'
+
+            user_payload = {
+                'goal': user.get('goal', 'build_muscle'),
+                'gender': user.get('gender', 'Male'),
+                'age': int(user.get('age', 25)),
+                'height_cm': float(user.get('height_cm', 170)),
+                'weight_kg': float(user.get('weight_kg', 70)),
+                'diet_type': user.get('diet_type', 'standard'),
+                'activity_level': user.get('activity_level') or user.get('activity_lvl') or 'moderate',
+                'equipment': user.get('equipment', 'full_gym'),
+                'frequency': int(user.get('frequency') or user.get('workouts_pw') or 4),
+                'region': user.get('region', 'indian'),
+                'experience_level': exp,
+                'active_injuries': user.get('active_injuries', [])
+            }
+
+            profile_data = build_profile(user_payload)
+            
+            workout_data = generate_workout(
+                profile=profile_data,
+                day_index=day_index,
+                injuries=user_payload['active_injuries'],
+                freshness_context={}
+            )
+
+            diet_data = generate_diet(
+                profile=profile_data,
+                fasting=None,
+                freshness_context={}
+            )
+
+            coach_ctx = {
+                'profile': profile_data,
+                'injuries': user_payload['active_injuries'],
+                'current_streak': int(user.get('streak', 0)),
+                'is_first_day': False
+            }
+            coach_tip_data = generate_coach_tip(coach_ctx)
+
+            insert_payload = {
+                "user_id": user_id,
+                "date": today_str,
+                "workout": workout_data,
+                "diet": diet_data,
+                "coach_tip": coach_tip_data,
+                "trigger_source": "nightly_cron"
+            }
+
+            write_res = requests.post(f"{sb_url}/rest/v1/user_protocols", headers=headers, json=insert_payload)
+            if not write_res.ok:
+                errors.append(f"User {user_id} write error: {write_res.text}")
+            else:
+                processed_count += 1
+
+        except Exception as inner_ex:
+            errors.append(f"User {user_id} processing crash: {str(inner_ex)}")
+            continue
+
+    return _ok({
+        "status": "batch_complete",
+        "processed_records": processed_count,
+        "target_date": today_str,
+        "logged_anomalies": errors
+    })
+
+
 if __name__ == '__main__':
     print('Fitment Brain v2 (stateless) starting...')
     print('  POST /api/v2/protocol/generate')
     print('  POST /api/v2/workout/regenerate')
     print('  POST /api/v2/diet/generate')
+    print('  POST /api/v2/cron/nightly')
     app.run(host='0.0.0.0', port=8000, debug=True)
