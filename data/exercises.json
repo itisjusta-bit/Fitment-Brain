@@ -24,7 +24,7 @@
     ],
     "rest_sec": 60,
     "home_alt": "Wide Push-Up",
-    "instructions": "Place hands shoulder-width, lower chest to floor, push back up.",
+    "instructions": "Place hands shoulder-width, lower chest to floor, push back up. Keep core tight throughout.",
     "calories_per_set": 8,
     "joint_friendly": true
   },
@@ -52,7 +52,7 @@
     ],
     "rest_sec": 60,
     "home_alt": "Push-Up",
-    "instructions": "Hands wider than shoulder-width to target outer chest.",
+    "instructions": "Hands wider than shoulder-width \u2014 targets outer chest fibres.",
     "calories_per_set": 9,
     "joint_friendly": true
   },
@@ -80,7 +80,7 @@
     ],
     "rest_sec": 60,
     "home_alt": "Push-Up",
-    "instructions": "Hands in diamond shape under chest, elbows close to body.",
+    "instructions": "Hands form a diamond shape under chest, elbows track close to body.",
     "calories_per_set": 10,
     "joint_friendly": false
   },
@@ -108,7 +108,7 @@
     ],
     "rest_sec": 60,
     "home_alt": "Push-Up",
-    "instructions": "Hands on elevated surface, targets lower chest.",
+    "instructions": "Hands on elevated surface (bench / chair). Targets lower chest.",
     "calories_per_set": 7,
     "joint_friendly": true
   },
@@ -137,7 +137,7 @@
     ],
     "rest_sec": 60,
     "home_alt": "Push-Up",
-    "instructions": "Feet elevated, hands on floor \u2014 targets upper chest.",
+    "instructions": "Feet elevated on chair, hands on floor \u2014 stresses upper chest.",
     "calories_per_set": 10,
     "joint_friendly": false
   },
@@ -166,7 +166,7 @@
     ],
     "rest_sec": 90,
     "home_alt": "Push-Up",
-    "instructions": "Lie flat, press dumbbells from chest to full extension.",
+    "instructions": "Lie flat, press dumbbells from chest to full lockout, controlled descent.",
     "calories_per_set": 12,
     "joint_friendly": true
   },
@@ -194,7 +194,7 @@
     ],
     "rest_sec": 90,
     "home_alt": "Incline Push-Up",
-    "instructions": "Bench at 30-45 degrees, press from upper chest.",
+    "instructions": "Bench at 30-45 degrees, press from upper chest. Do not flare elbows past 75 degrees.",
     "calories_per_set": 12,
     "joint_friendly": true
   },
@@ -220,7 +220,7 @@
     ],
     "rest_sec": 60,
     "home_alt": "Push-Up",
-    "instructions": "Arms wide, slight elbow bend, squeeze chest at top.",
+    "instructions": "Arms wide with slight elbow bend, arc up and squeeze chest hard at top.",
     "calories_per_set": 10,
     "joint_friendly": true
   },
@@ -247,8 +247,8 @@
       8
     ],
     "rest_sec": 120,
-    "home_alt": "Push-Up",
-    "instructions": "Grip bar slightly wider than shoulder, lower to chest, press.",
+    "home_alt": "Dumbbell Bench Press",
+    "instructions": "Grip slightly wider than shoulder, lower bar to nipple line, drive up. Arch upper back.",
     "calories_per_set": 15,
     "joint_friendly": false
   },
@@ -273,8 +273,282 @@
     ],
     "rest_sec": 60,
     "home_alt": "Dumbbell Flyes",
-    "instructions": "Pull cables from high to low in an arc, squeeze chest.",
+    "instructions": "Pull cables from high to low in an arc, cross hands slightly at bottom, squeeze.",
     "calories_per_set": 9,
+    "joint_friendly": true
+  },
+  {
+    "id": "CH011",
+    "name": "Deficit Push-Up",
+    "muscle": "chest",
+    "rotation_group": "bodyweight_press",
+    "secondary": [
+      "triceps",
+      "shoulders"
+    ],
+    "equipment": [
+      "none",
+      "bodyweight"
+    ],
+    "difficulty": 2,
+    "category": "compound",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      8,
+      14
+    ],
+    "rest_sec": 60,
+    "home_alt": "Push-Up",
+    "instructions": "Hands on books or handles, lower chest BELOW hand level for extra range of motion.",
+    "calories_per_set": 11,
+    "joint_friendly": false
+  },
+  {
+    "id": "CH012",
+    "name": "Chest Dip",
+    "muscle": "chest",
+    "rotation_group": "bodyweight_press",
+    "secondary": [
+      "triceps",
+      "shoulders"
+    ],
+    "equipment": [
+      "gym"
+    ],
+    "difficulty": 2,
+    "category": "compound",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      8,
+      15
+    ],
+    "rest_sec": 75,
+    "home_alt": "Decline Push-Up",
+    "instructions": "Lean torso forward 30 degrees on dip bars \u2014 more chest recruitment than tricep dip.",
+    "calories_per_set": 13,
+    "joint_friendly": false
+  },
+  {
+    "id": "CH013",
+    "name": "Cable Fly High to Low",
+    "muscle": "chest",
+    "rotation_group": "fly_isolation",
+    "secondary": [],
+    "equipment": [
+      "gym"
+    ],
+    "difficulty": 2,
+    "category": "isolation",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      12,
+      15
+    ],
+    "rest_sec": 60,
+    "home_alt": "Dumbbell Flyes",
+    "instructions": "Cables at high setting, pull downward in an arc, squeeze lower chest at bottom.",
+    "calories_per_set": 9,
+    "joint_friendly": true
+  },
+  {
+    "id": "CH014",
+    "name": "Cable Fly Low to High",
+    "muscle": "chest",
+    "rotation_group": "fly_isolation",
+    "secondary": [],
+    "equipment": [
+      "gym"
+    ],
+    "difficulty": 2,
+    "category": "isolation",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      12,
+      15
+    ],
+    "rest_sec": 60,
+    "home_alt": "Incline Push-Up",
+    "instructions": "Cables at low setting, pull upward in an arc, squeeze upper chest at top.",
+    "calories_per_set": 9,
+    "joint_friendly": true
+  },
+  {
+    "id": "CH015",
+    "name": "Landmine Press",
+    "muscle": "chest",
+    "rotation_group": "incline_press",
+    "secondary": [
+      "shoulders",
+      "triceps"
+    ],
+    "equipment": [
+      "gym"
+    ],
+    "difficulty": 2,
+    "category": "compound",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      8,
+      12
+    ],
+    "rest_sec": 75,
+    "home_alt": "Dumbbell Incline Press",
+    "instructions": "One end of barbell anchored, press the other end from chest height diagonally upward.",
+    "calories_per_set": 11,
+    "joint_friendly": true
+  },
+  {
+    "id": "CH016",
+    "name": "Single Arm Dumbbell Press",
+    "muscle": "chest",
+    "rotation_group": "flat_press",
+    "secondary": [
+      "triceps",
+      "core"
+    ],
+    "equipment": [
+      "dumbbells",
+      "gym"
+    ],
+    "difficulty": 2,
+    "category": "compound",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      10,
+      14
+    ],
+    "rest_sec": 75,
+    "home_alt": "Push-Up",
+    "instructions": "One dumbbell, press unilaterally. Anti-rotation core demand. Keep opposite hand on chest.",
+    "calories_per_set": 11,
+    "joint_friendly": true
+  },
+  {
+    "id": "CH017",
+    "name": "Smith Machine Press",
+    "muscle": "chest",
+    "rotation_group": "flat_press",
+    "secondary": [
+      "triceps"
+    ],
+    "equipment": [
+      "gym"
+    ],
+    "difficulty": 2,
+    "category": "compound",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      8,
+      12
+    ],
+    "rest_sec": 90,
+    "home_alt": "Dumbbell Bench Press",
+    "instructions": "Fixed bar path. Grip slightly wider than shoulder, lower to chest, press up smoothly.",
+    "calories_per_set": 13,
+    "joint_friendly": true
+  },
+  {
+    "id": "CH018",
+    "name": "Svend Press",
+    "muscle": "chest",
+    "rotation_group": "fly_isolation",
+    "secondary": [],
+    "equipment": [
+      "dumbbells",
+      "gym"
+    ],
+    "difficulty": 1,
+    "category": "isolation",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      12,
+      18
+    ],
+    "rest_sec": 45,
+    "home_alt": "Push-Up",
+    "instructions": "Hold two plates together at chest, press forward squeezing plates hard, pull back slowly.",
+    "calories_per_set": 7,
+    "joint_friendly": true
+  },
+  {
+    "id": "CH019",
+    "name": "Chest Squeeze Press",
+    "muscle": "chest",
+    "rotation_group": "flat_press",
+    "secondary": [
+      "triceps"
+    ],
+    "equipment": [
+      "dumbbells",
+      "gym"
+    ],
+    "difficulty": 2,
+    "category": "compound",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      10,
+      15
+    ],
+    "rest_sec": 60,
+    "home_alt": "Push-Up",
+    "instructions": "Press two dumbbells together tightly throughout, constant chest tension, slow tempo.",
+    "calories_per_set": 10,
+    "joint_friendly": true
+  },
+  {
+    "id": "CH020",
+    "name": "Elevated Feet Push-Up",
+    "muscle": "chest",
+    "rotation_group": "incline_press",
+    "secondary": [
+      "shoulders",
+      "triceps"
+    ],
+    "equipment": [
+      "none",
+      "bodyweight"
+    ],
+    "difficulty": 2,
+    "category": "compound",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      8,
+      14
+    ],
+    "rest_sec": 60,
+    "home_alt": "Decline Push-Up",
+    "instructions": "Feet on chair behind you, hands on floor. Hits upper chest like an incline press.",
+    "calories_per_set": 10,
     "joint_friendly": true
   },
   {
@@ -301,7 +575,7 @@
     ],
     "rest_sec": 90,
     "home_alt": "Inverted Row",
-    "instructions": "Hang from bar, pull chest to bar, lower slowly.",
+    "instructions": "Hang from bar, pull chest to bar, lower slowly with control. Full dead hang each rep.",
     "calories_per_set": 14,
     "joint_friendly": true
   },
@@ -329,7 +603,7 @@
     ],
     "rest_sec": 90,
     "home_alt": "Inverted Row",
-    "instructions": "Underhand grip, pull chin over bar.",
+    "instructions": "Underhand grip shoulder-width, pull chin over bar, squeeze biceps at top.",
     "calories_per_set": 13,
     "joint_friendly": true
   },
@@ -357,7 +631,7 @@
     ],
     "rest_sec": 60,
     "home_alt": "Superman",
-    "instructions": "Under a table, pull chest up while keeping body straight.",
+    "instructions": "Under a table or bar, body straight, pull chest up to bar, lower with control.",
     "calories_per_set": 10,
     "joint_friendly": true
   },
@@ -385,7 +659,7 @@
     ],
     "rest_sec": 45,
     "home_alt": "Bird-Dog",
-    "instructions": "Lie face down, lift arms and legs simultaneously.",
+    "instructions": "Lie face down, simultaneously lift arms and legs, hold 1 second at top, lower.",
     "calories_per_set": 6,
     "joint_friendly": true
   },
@@ -414,7 +688,7 @@
     ],
     "rest_sec": 45,
     "home_alt": "Superman",
-    "instructions": "On all fours, extend opposite arm and leg, hold 2s.",
+    "instructions": "On all fours, extend opposite arm and leg simultaneously, hold 2s, return slow.",
     "calories_per_set": 5,
     "joint_friendly": true
   },
@@ -442,7 +716,7 @@
     ],
     "rest_sec": 60,
     "home_alt": "Inverted Row",
-    "instructions": "One knee on bench, pull dumbbell to hip, elbow close.",
+    "instructions": "One knee and hand on bench, pull dumbbell to hip with elbow close. Don't rotate torso.",
     "calories_per_set": 11,
     "joint_friendly": true
   },
@@ -470,7 +744,7 @@
     ],
     "rest_sec": 120,
     "home_alt": "Dumbbell Row",
-    "instructions": "Hinge at hips, pull bar to lower chest, squeeze back.",
+    "instructions": "45-degree hinge, neutral spine, pull bar to lower chest, squeeze shoulder blades hard.",
     "calories_per_set": 15,
     "joint_friendly": false
   },
@@ -497,7 +771,7 @@
     ],
     "rest_sec": 90,
     "home_alt": "Pull-Up",
-    "instructions": "Pull bar to upper chest, lead with elbows.",
+    "instructions": "Grip wider than shoulder, pull bar to upper chest leading with elbows, control the return.",
     "calories_per_set": 12,
     "joint_friendly": true
   },
@@ -524,7 +798,7 @@
     ],
     "rest_sec": 75,
     "home_alt": "Dumbbell Row",
-    "instructions": "Sit upright, pull handle to abdomen, squeeze shoulder blades.",
+    "instructions": "Sit tall, pull handle to abdomen, squeeze shoulder blades together, return under control.",
     "calories_per_set": 11,
     "joint_friendly": true
   },
@@ -553,9 +827,286 @@
     ],
     "rest_sec": 180,
     "home_alt": "Good Morning",
-    "instructions": "Neutral spine, drive through heels, lock out hips at top.",
+    "instructions": "Bar over mid-foot, neutral spine, push floor away, lock hips and knees simultaneously at top.",
     "calories_per_set": 20,
     "joint_friendly": false
+  },
+  {
+    "id": "BA011",
+    "name": "T-Bar Row",
+    "muscle": "back",
+    "rotation_group": "horizontal_pull",
+    "secondary": [
+      "biceps",
+      "core"
+    ],
+    "equipment": [
+      "gym"
+    ],
+    "difficulty": 3,
+    "category": "compound",
+    "sets_range": [
+      4,
+      5
+    ],
+    "reps_range": [
+      6,
+      10
+    ],
+    "rest_sec": 120,
+    "home_alt": "Dumbbell Row",
+    "instructions": "Straddle the bar, hinge at hips, row the loaded end to chest. Squeeze hard at top.",
+    "calories_per_set": 15,
+    "joint_friendly": false
+  },
+  {
+    "id": "BA012",
+    "name": "Meadows Row",
+    "muscle": "back",
+    "rotation_group": "horizontal_pull",
+    "secondary": [
+      "biceps"
+    ],
+    "equipment": [
+      "gym"
+    ],
+    "difficulty": 3,
+    "category": "compound",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      8,
+      12
+    ],
+    "rest_sec": 90,
+    "home_alt": "Dumbbell Row",
+    "instructions": "Stand beside landmine, grip end, row elbow high and wide. Extreme lat stretch at bottom.",
+    "calories_per_set": 13,
+    "joint_friendly": false
+  },
+  {
+    "id": "BA013",
+    "name": "Chest Supported Row",
+    "muscle": "back",
+    "rotation_group": "horizontal_pull",
+    "secondary": [
+      "biceps"
+    ],
+    "equipment": [
+      "dumbbells",
+      "gym"
+    ],
+    "difficulty": 2,
+    "category": "compound",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      10,
+      14
+    ],
+    "rest_sec": 75,
+    "home_alt": "Dumbbell Row",
+    "instructions": "Lie face-down on incline bench, row dumbbells. Eliminates lower back involvement completely.",
+    "calories_per_set": 11,
+    "joint_friendly": true
+  },
+  {
+    "id": "BA014",
+    "name": "Face Pull",
+    "muscle": "back",
+    "rotation_group": "posterior_chain",
+    "secondary": [
+      "shoulders"
+    ],
+    "equipment": [
+      "gym"
+    ],
+    "difficulty": 1,
+    "category": "isolation",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      15,
+      20
+    ],
+    "rest_sec": 45,
+    "home_alt": "Band Pull-Apart",
+    "instructions": "Cable at face height, rope attachment, pull to forehead with elbows flared high and wide.",
+    "calories_per_set": 7,
+    "joint_friendly": true
+  },
+  {
+    "id": "BA015",
+    "name": "Straight Arm Pulldown",
+    "muscle": "back",
+    "rotation_group": "vertical_pull",
+    "secondary": [],
+    "equipment": [
+      "gym"
+    ],
+    "difficulty": 1,
+    "category": "isolation",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      12,
+      16
+    ],
+    "rest_sec": 60,
+    "home_alt": "Superman",
+    "instructions": "Arms straight, hinge at shoulder joint, push cable bar down to hips. Lats only.",
+    "calories_per_set": 8,
+    "joint_friendly": true
+  },
+  {
+    "id": "BA016",
+    "name": "Good Morning",
+    "muscle": "back",
+    "rotation_group": "posterior_chain",
+    "secondary": [
+      "hamstrings",
+      "glutes"
+    ],
+    "equipment": [
+      "none",
+      "bodyweight",
+      "gym"
+    ],
+    "difficulty": 2,
+    "category": "compound",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      10,
+      15
+    ],
+    "rest_sec": 75,
+    "home_alt": "Superman",
+    "instructions": "Barbell or bodyweight on upper back, hinge at hips keeping neutral spine, return slowly.",
+    "calories_per_set": 12,
+    "joint_friendly": true
+  },
+  {
+    "id": "BA017",
+    "name": "Single Arm Cable Row",
+    "muscle": "back",
+    "rotation_group": "horizontal_pull",
+    "secondary": [
+      "biceps",
+      "core"
+    ],
+    "equipment": [
+      "gym"
+    ],
+    "difficulty": 2,
+    "category": "compound",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      10,
+      14
+    ],
+    "rest_sec": 60,
+    "home_alt": "Dumbbell Row",
+    "instructions": "One arm on cable, allow torso to rotate slightly, row and rotate back \u2014 great lat activation.",
+    "calories_per_set": 10,
+    "joint_friendly": true
+  },
+  {
+    "id": "BA018",
+    "name": "Rack Pull",
+    "muscle": "back",
+    "rotation_group": "posterior_chain",
+    "secondary": [
+      "glutes",
+      "traps"
+    ],
+    "equipment": [
+      "gym"
+    ],
+    "difficulty": 3,
+    "category": "compound",
+    "sets_range": [
+      4,
+      5
+    ],
+    "reps_range": [
+      4,
+      8
+    ],
+    "rest_sec": 150,
+    "home_alt": "Deadlift",
+    "instructions": "Deadlift from knee height (pins in rack). Allows heavier loads, focuses on upper back and traps.",
+    "calories_per_set": 18,
+    "joint_friendly": false
+  },
+  {
+    "id": "BA019",
+    "name": "Pendlay Row",
+    "muscle": "back",
+    "rotation_group": "horizontal_pull",
+    "secondary": [
+      "biceps",
+      "core"
+    ],
+    "equipment": [
+      "gym"
+    ],
+    "difficulty": 3,
+    "category": "compound",
+    "sets_range": [
+      4,
+      5
+    ],
+    "reps_range": [
+      5,
+      8
+    ],
+    "rest_sec": 120,
+    "home_alt": "Bent-Over Barbell Row",
+    "instructions": "Bar on floor each rep, torso parallel, explosive pull to chest. Reset completely each time.",
+    "calories_per_set": 16,
+    "joint_friendly": false
+  },
+  {
+    "id": "BA020",
+    "name": "Seal Row",
+    "muscle": "back",
+    "rotation_group": "horizontal_pull",
+    "secondary": [
+      "biceps"
+    ],
+    "equipment": [
+      "dumbbells",
+      "gym"
+    ],
+    "difficulty": 2,
+    "category": "compound",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      10,
+      14
+    ],
+    "rest_sec": 75,
+    "home_alt": "Chest Supported Row",
+    "instructions": "Lie prone on elevated bench, row dumbbells straight up. Full chest support, zero cheating possible.",
+    "calories_per_set": 11,
+    "joint_friendly": true
   },
   {
     "id": "LE001",
@@ -582,7 +1133,7 @@
     ],
     "rest_sec": 60,
     "home_alt": "Wall Sit",
-    "instructions": "Feet shoulder-width, squat until thighs parallel to floor.",
+    "instructions": "Feet shoulder-width, squat until thighs parallel or below, drive through heels.",
     "calories_per_set": 10,
     "joint_friendly": true
   },
@@ -611,7 +1162,7 @@
     ],
     "rest_sec": 60,
     "home_alt": "Bodyweight Squat",
-    "instructions": "Squat then explode upward, land softly.",
+    "instructions": "Squat to parallel then explode upward \u2014 arms swing for momentum. Land softly, absorb impact.",
     "calories_per_set": 14,
     "joint_friendly": false
   },
@@ -639,7 +1190,7 @@
     ],
     "rest_sec": 60,
     "home_alt": "Step-Up",
-    "instructions": "Step forward, lower knee to 90 degrees, push back to start.",
+    "instructions": "Step forward, lower back knee toward floor until front thigh is parallel. Push through front heel.",
     "calories_per_set": 11,
     "joint_friendly": true
   },
@@ -667,7 +1218,7 @@
     ],
     "rest_sec": 60,
     "home_alt": "Lunge",
-    "instructions": "Step backward, lower knee toward floor, push forward.",
+    "instructions": "Step backward, lower knee toward floor. Less shear on front knee than forward lunge.",
     "calories_per_set": 11,
     "joint_friendly": true
   },
@@ -696,7 +1247,7 @@
     ],
     "rest_sec": 45,
     "home_alt": "Hip Thrust",
-    "instructions": "Lie on back, feet flat, drive hips to ceiling, squeeze glutes.",
+    "instructions": "Feet flat on floor, drive hips to ceiling, squeeze glutes hard at top, hold 1 second.",
     "calories_per_set": 7,
     "joint_friendly": true
   },
@@ -724,7 +1275,7 @@
     ],
     "rest_sec": 60,
     "home_alt": "Bodyweight Squat",
-    "instructions": "Lean against wall at 90 degrees, hold position. Reps = seconds.",
+    "instructions": "Lean against wall, thighs parallel to floor, hold. Reps = seconds.",
     "calories_per_set": 9,
     "joint_friendly": true
   },
@@ -752,7 +1303,7 @@
     ],
     "rest_sec": 60,
     "home_alt": "Lunge",
-    "instructions": "Step onto raised surface, drive through heel, lower back.",
+    "instructions": "Step onto sturdy surface, drive through heel to stand, lower back under control.",
     "calories_per_set": 9,
     "joint_friendly": true
   },
@@ -781,7 +1332,7 @@
     ],
     "rest_sec": 75,
     "home_alt": "Bodyweight Squat",
-    "instructions": "Hold dumbbell at chest, squat deep, elbows inside knees.",
+    "instructions": "Hold dumbbell at chest, squat deep with elbows inside knees. Great for beginners.",
     "calories_per_set": 13,
     "joint_friendly": true
   },
@@ -810,7 +1361,7 @@
     ],
     "rest_sec": 90,
     "home_alt": "Glute Bridge",
-    "instructions": "Hinge at hips, keep back flat, feel hamstring stretch.",
+    "instructions": "Hinge at hips, push them back, lower weights along legs, feel hamstring stretch, drive back up.",
     "calories_per_set": 14,
     "joint_friendly": true
   },
@@ -839,7 +1390,7 @@
     ],
     "rest_sec": 180,
     "home_alt": "Dumbbell Goblet Squat",
-    "instructions": "Bar on upper traps, squat below parallel, drive up.",
+    "instructions": "Bar on upper traps, brace core, squat below parallel, drive knees out, explode up.",
     "calories_per_set": 18,
     "joint_friendly": false
   },
@@ -866,7 +1417,7 @@
     ],
     "rest_sec": 90,
     "home_alt": "Bodyweight Squat",
-    "instructions": "Feet shoulder-width on platform, press to full extension.",
+    "instructions": "Feet shoulder-width on platform, press to near lockout, control the eccentric fully.",
     "calories_per_set": 14,
     "joint_friendly": true
   },
@@ -893,7 +1444,7 @@
     ],
     "rest_sec": 60,
     "home_alt": "Romanian Deadlift",
-    "instructions": "Curl heels toward glutes, squeeze at top.",
+    "instructions": "Curl heels to glutes, squeeze hamstrings hard at top, lower under full control.",
     "calories_per_set": 9,
     "joint_friendly": true
   },
@@ -922,8 +1473,298 @@
     ],
     "rest_sec": 45,
     "home_alt": "Calf Raise",
-    "instructions": "Rise onto toes, squeeze calves at top, lower slowly.",
+    "instructions": "Rise onto toes, hold 1 second at peak, lower with control. Pause at bottom for full stretch.",
     "calories_per_set": 6,
+    "joint_friendly": true
+  },
+  {
+    "id": "LE014",
+    "name": "Bulgarian Split Squat",
+    "muscle": "legs",
+    "rotation_group": "lunge_pattern",
+    "secondary": [
+      "glutes",
+      "core"
+    ],
+    "equipment": [
+      "none",
+      "bodyweight",
+      "dumbbells",
+      "gym"
+    ],
+    "difficulty": 2,
+    "category": "compound",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      8,
+      12
+    ],
+    "rest_sec": 90,
+    "home_alt": "Reverse Lunge",
+    "instructions": "Rear foot elevated on bench, front foot forward. Lower until front thigh is parallel. Brutal and effective.",
+    "calories_per_set": 14,
+    "joint_friendly": false
+  },
+  {
+    "id": "LE015",
+    "name": "Sumo Squat",
+    "muscle": "legs",
+    "rotation_group": "squat_pattern",
+    "secondary": [
+      "glutes",
+      "inner_thigh"
+    ],
+    "equipment": [
+      "none",
+      "bodyweight",
+      "dumbbells",
+      "gym"
+    ],
+    "difficulty": 1,
+    "category": "compound",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      12,
+      20
+    ],
+    "rest_sec": 60,
+    "home_alt": "Bodyweight Squat",
+    "instructions": "Wide stance, toes pointed out 45 degrees. Targets inner thighs and glutes. Keep chest tall.",
+    "calories_per_set": 11,
+    "joint_friendly": true
+  },
+  {
+    "id": "LE016",
+    "name": "Hack Squat",
+    "muscle": "legs",
+    "rotation_group": "squat_pattern",
+    "secondary": [
+      "glutes"
+    ],
+    "equipment": [
+      "gym"
+    ],
+    "difficulty": 2,
+    "category": "compound",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      10,
+      14
+    ],
+    "rest_sec": 90,
+    "home_alt": "Leg Press",
+    "instructions": "Machine: shoulder pads, feet low on platform. Full range squat. High quad demand.",
+    "calories_per_set": 14,
+    "joint_friendly": true
+  },
+  {
+    "id": "LE017",
+    "name": "Nordic Curl",
+    "muscle": "legs",
+    "rotation_group": "posterior_chain",
+    "secondary": [
+      "hamstrings"
+    ],
+    "equipment": [
+      "none",
+      "bodyweight",
+      "gym"
+    ],
+    "difficulty": 3,
+    "category": "isolation",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      4,
+      8
+    ],
+    "rest_sec": 120,
+    "home_alt": "Romanian Deadlift",
+    "instructions": "Knees anchored, lower body forward controlling the fall with hamstrings. Hardest hamstring exercise.",
+    "calories_per_set": 12,
+    "joint_friendly": false
+  },
+  {
+    "id": "LE018",
+    "name": "Hip Thrust",
+    "muscle": "legs",
+    "rotation_group": "posterior_chain",
+    "secondary": [
+      "glutes",
+      "core"
+    ],
+    "equipment": [
+      "none",
+      "bodyweight",
+      "dumbbells",
+      "gym"
+    ],
+    "difficulty": 2,
+    "category": "isolation",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      12,
+      18
+    ],
+    "rest_sec": 75,
+    "home_alt": "Glute Bridge",
+    "instructions": "Upper back on bench, drive hips up, barbell or bodyweight across hips. Squeeze glutes hard at top.",
+    "calories_per_set": 12,
+    "joint_friendly": true
+  },
+  {
+    "id": "LE019",
+    "name": "Sissy Squat",
+    "muscle": "legs",
+    "rotation_group": "squat_pattern",
+    "secondary": [
+      "quads"
+    ],
+    "equipment": [
+      "none",
+      "bodyweight"
+    ],
+    "difficulty": 3,
+    "category": "isolation",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      8,
+      12
+    ],
+    "rest_sec": 60,
+    "home_alt": "Bodyweight Squat",
+    "instructions": "Hold support, lean back as you lower, knees forward over toes, extreme quad stretch. Not for bad knees.",
+    "calories_per_set": 10,
+    "joint_friendly": false
+  },
+  {
+    "id": "LE020",
+    "name": "Lateral Band Walk",
+    "muscle": "legs",
+    "rotation_group": "isometric",
+    "secondary": [
+      "glutes",
+      "hip_abductors"
+    ],
+    "equipment": [
+      "none",
+      "bodyweight"
+    ],
+    "difficulty": 1,
+    "category": "isolation",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      15,
+      20
+    ],
+    "rest_sec": 45,
+    "home_alt": "Standing Hip Abduction",
+    "instructions": "Resistance band around ankles, quarter squat, walk sideways maintaining tension. Great glute med activation.",
+    "calories_per_set": 6,
+    "joint_friendly": true
+  },
+  {
+    "id": "LE021",
+    "name": "Single Leg Press",
+    "muscle": "legs",
+    "rotation_group": "squat_pattern",
+    "secondary": [
+      "glutes"
+    ],
+    "equipment": [
+      "gym"
+    ],
+    "difficulty": 2,
+    "category": "compound",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      10,
+      14
+    ],
+    "rest_sec": 75,
+    "home_alt": "Lunge",
+    "instructions": "One foot on platform, press through heel. Fixes left-right imbalances. Keep opposite leg off machine.",
+    "calories_per_set": 12,
+    "joint_friendly": true
+  },
+  {
+    "id": "LE022",
+    "name": "Tibialis Raise",
+    "muscle": "legs",
+    "rotation_group": "isometric",
+    "secondary": [
+      "calves"
+    ],
+    "equipment": [
+      "none",
+      "bodyweight"
+    ],
+    "difficulty": 1,
+    "category": "isolation",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      15,
+      25
+    ],
+    "rest_sec": 30,
+    "home_alt": "Calf Raise",
+    "instructions": "Heels on floor, raise toes toward shins. Anterior tibialis \u2014 prevents shin splints. Often neglected.",
+    "calories_per_set": 5,
+    "joint_friendly": true
+  },
+  {
+    "id": "LE023",
+    "name": "Donkey Calf Raise",
+    "muscle": "legs",
+    "rotation_group": "isometric",
+    "secondary": [
+      "calves"
+    ],
+    "equipment": [
+      "none",
+      "bodyweight",
+      "gym"
+    ],
+    "difficulty": 1,
+    "category": "isolation",
+    "sets_range": [
+      4,
+      5
+    ],
+    "reps_range": [
+      15,
+      25
+    ],
+    "rest_sec": 30,
+    "home_alt": "Calf Raise",
+    "instructions": "Hinge forward at hips holding support, raise heels \u2014 full range of motion for soleus and gastroc.",
+    "calories_per_set": 7,
     "joint_friendly": true
   },
   {
@@ -950,7 +1791,7 @@
     ],
     "rest_sec": 60,
     "home_alt": "Shoulder Tap",
-    "instructions": "Inverted V position, lower head to floor, push back up.",
+    "instructions": "Inverted V position (high hips), bend elbows to lower head toward floor, push back up.",
     "calories_per_set": 10,
     "joint_friendly": false
   },
@@ -976,7 +1817,7 @@
     ],
     "rest_sec": 60,
     "home_alt": "Band Lateral Raise",
-    "instructions": "Arms at sides, raise to shoulder height, lower slowly.",
+    "instructions": "Arms at sides, raise to shoulder height with slight forward lean, pinky slightly up at top.",
     "calories_per_set": 8,
     "joint_friendly": true
   },
@@ -1002,7 +1843,7 @@
     ],
     "rest_sec": 60,
     "home_alt": "Pike Push-Up",
-    "instructions": "Raise dumbbells straight in front to shoulder height.",
+    "instructions": "Alternate arms or both together, raise to shoulder height. Control the descent.",
     "calories_per_set": 8,
     "joint_friendly": true
   },
@@ -1030,7 +1871,7 @@
     ],
     "rest_sec": 90,
     "home_alt": "Pike Push-Up",
-    "instructions": "Press dumbbells overhead from shoulder height.",
+    "instructions": "Dumbbells at ear height, press overhead to lockout. Neutral grip (palms facing in) is easier on shoulders.",
     "calories_per_set": 12,
     "joint_friendly": true
   },
@@ -1058,7 +1899,7 @@
     ],
     "rest_sec": 120,
     "home_alt": "Dumbbell Shoulder Press",
-    "instructions": "Press bar from front rack to full overhead extension.",
+    "instructions": "Bar from front rack, press overhead. Push head through at lockout. Brace abs hard throughout.",
     "calories_per_set": 15,
     "joint_friendly": false
   },
@@ -1086,7 +1927,7 @@
     ],
     "rest_sec": 75,
     "home_alt": "Dumbbell Shoulder Press",
-    "instructions": "Start palms facing you, rotate out while pressing up.",
+    "instructions": "Start with palms facing you, rotate palms forward as you press overhead. Hits all three heads.",
     "calories_per_set": 12,
     "joint_friendly": true
   },
@@ -1114,9 +1955,226 @@
     ],
     "rest_sec": 45,
     "home_alt": "Plank",
-    "instructions": "High plank, tap opposite shoulder while keeping hips still.",
+    "instructions": "High plank, tap opposite shoulder alternately. Keep hips perfectly still \u2014 anti-rotation core work.",
     "calories_per_set": 7,
     "joint_friendly": true
+  },
+  {
+    "id": "SH008",
+    "name": "Cable Lateral Raise",
+    "muscle": "shoulders",
+    "rotation_group": "lateral_isolation",
+    "secondary": [],
+    "equipment": [
+      "gym"
+    ],
+    "difficulty": 1,
+    "category": "isolation",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      12,
+      16
+    ],
+    "rest_sec": 60,
+    "home_alt": "Lateral Raise",
+    "instructions": "Cable at lowest setting, one arm, raise to shoulder height. Constant tension unlike dumbbells.",
+    "calories_per_set": 8,
+    "joint_friendly": true
+  },
+  {
+    "id": "SH009",
+    "name": "Upright Row",
+    "muscle": "shoulders",
+    "rotation_group": "lateral_isolation",
+    "secondary": [
+      "traps",
+      "biceps"
+    ],
+    "equipment": [
+      "dumbbells",
+      "gym"
+    ],
+    "difficulty": 2,
+    "category": "compound",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      10,
+      14
+    ],
+    "rest_sec": 60,
+    "home_alt": "Lateral Raise",
+    "instructions": "Pull weight straight up to chin, elbows flare out and up. Use wide grip to reduce shoulder impingement risk.",
+    "calories_per_set": 10,
+    "joint_friendly": false
+  },
+  {
+    "id": "SH010",
+    "name": "Leaning Lateral Raise",
+    "muscle": "shoulders",
+    "rotation_group": "lateral_isolation",
+    "secondary": [],
+    "equipment": [
+      "dumbbells",
+      "gym"
+    ],
+    "difficulty": 2,
+    "category": "isolation",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      12,
+      16
+    ],
+    "rest_sec": 60,
+    "home_alt": "Lateral Raise",
+    "instructions": "Hold support and lean away, raise dumbbell on free arm. Greater stretch and range than standing version.",
+    "calories_per_set": 9,
+    "joint_friendly": true
+  },
+  {
+    "id": "SH011",
+    "name": "Bradford Press",
+    "muscle": "shoulders",
+    "rotation_group": "overhead_press",
+    "secondary": [
+      "triceps",
+      "traps"
+    ],
+    "equipment": [
+      "gym"
+    ],
+    "difficulty": 3,
+    "category": "compound",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      8,
+      12
+    ],
+    "rest_sec": 90,
+    "home_alt": "Dumbbell Shoulder Press",
+    "instructions": "Press bar over head, lower behind neck, press back over, alternate front-back. High shoulder mobility needed.",
+    "calories_per_set": 13,
+    "joint_friendly": false
+  },
+  {
+    "id": "SH012",
+    "name": "Single Arm Lateral Raise",
+    "muscle": "shoulders",
+    "rotation_group": "lateral_isolation",
+    "secondary": [],
+    "equipment": [
+      "dumbbells",
+      "gym"
+    ],
+    "difficulty": 1,
+    "category": "isolation",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      12,
+      16
+    ],
+    "rest_sec": 45,
+    "home_alt": "Lateral Raise",
+    "instructions": "Hold a support with free hand for stability. Greater focus and control on working shoulder.",
+    "calories_per_set": 8,
+    "joint_friendly": true
+  },
+  {
+    "id": "SH013",
+    "name": "Rear Delt Fly",
+    "muscle": "shoulders",
+    "rotation_group": "rear_delt",
+    "secondary": [
+      "back"
+    ],
+    "equipment": [
+      "dumbbells",
+      "gym"
+    ],
+    "difficulty": 1,
+    "category": "isolation",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      12,
+      18
+    ],
+    "rest_sec": 60,
+    "home_alt": "Face Pull",
+    "instructions": "Hinge forward 45-90 degrees, raise dumbbells sideways leading with elbows. Targets posterior deltoid.",
+    "calories_per_set": 8,
+    "joint_friendly": true
+  },
+  {
+    "id": "SH014",
+    "name": "Machine Shoulder Press",
+    "muscle": "shoulders",
+    "rotation_group": "overhead_press",
+    "secondary": [
+      "triceps"
+    ],
+    "equipment": [
+      "gym"
+    ],
+    "difficulty": 1,
+    "category": "compound",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      10,
+      14
+    ],
+    "rest_sec": 75,
+    "home_alt": "Dumbbell Shoulder Press",
+    "instructions": "Guided press machine. Easier to learn than free weights. Good for beginners or injury rehab.",
+    "calories_per_set": 11,
+    "joint_friendly": true
+  },
+  {
+    "id": "SH015",
+    "name": "Behind Neck Press",
+    "muscle": "shoulders",
+    "rotation_group": "overhead_press",
+    "secondary": [
+      "triceps",
+      "traps"
+    ],
+    "equipment": [
+      "gym"
+    ],
+    "difficulty": 3,
+    "category": "compound",
+    "sets_range": [
+      4,
+      5
+    ],
+    "reps_range": [
+      6,
+      10
+    ],
+    "rest_sec": 120,
+    "home_alt": "Overhead Press (Barbell)",
+    "instructions": "Bar lowered behind neck to upper traps. Extreme shoulder mobility required. High injury risk \u2014 advanced only.",
+    "calories_per_set": 14,
+    "joint_friendly": false
   },
   {
     "id": "AR001",
@@ -1142,7 +2200,7 @@
     ],
     "rest_sec": 60,
     "home_alt": "Diamond Push-Up",
-    "instructions": "Hands on chair, lower until elbows 90 degrees, press back up.",
+    "instructions": "Hands on chair behind you, lower until elbows at 90 degrees, press back up. Keep body upright.",
     "calories_per_set": 11,
     "joint_friendly": false
   },
@@ -1168,7 +2226,7 @@
     ],
     "rest_sec": 60,
     "home_alt": "Tricep Dip",
-    "instructions": "Hold dumbbell overhead, lower behind head, extend.",
+    "instructions": "Hold one dumbbell overhead with both hands, lower behind head, extend fully. Keep elbows close.",
     "calories_per_set": 9,
     "joint_friendly": true
   },
@@ -1193,7 +2251,7 @@
     ],
     "rest_sec": 60,
     "home_alt": "Tricep Dip",
-    "instructions": "Push cable down until arms fully extended.",
+    "instructions": "Elbows pinned at sides, push cable down to full lockout, control return. Rope or bar attachment.",
     "calories_per_set": 8,
     "joint_friendly": true
   },
@@ -1219,7 +2277,7 @@
     ],
     "rest_sec": 60,
     "home_alt": "Inverted Row",
-    "instructions": "Curl dumbbells from hips to shoulders, squeeze at top.",
+    "instructions": "Curl from hips to shoulders, supinate wrist at top, controlled 2-second descent.",
     "calories_per_set": 8,
     "joint_friendly": true
   },
@@ -1247,7 +2305,7 @@
     ],
     "rest_sec": 60,
     "home_alt": "Bicep Curl",
-    "instructions": "Palms facing inward, curl dumbbells to shoulders.",
+    "instructions": "Palms facing inward throughout. Works brachialis and brachioradialis more than standard curl.",
     "calories_per_set": 8,
     "joint_friendly": true
   },
@@ -1272,8 +2330,216 @@
     ],
     "rest_sec": 75,
     "home_alt": "Dumbbell Curl",
-    "instructions": "Stand with barbell, curl to shoulder height, lower slow.",
+    "instructions": "Supinated grip, elbows pinned at sides, curl to chin, lower in 3 seconds.",
     "calories_per_set": 9,
+    "joint_friendly": true
+  },
+  {
+    "id": "AR007",
+    "name": "Spider Curl",
+    "muscle": "biceps",
+    "rotation_group": null,
+    "secondary": [],
+    "equipment": [
+      "dumbbells",
+      "gym"
+    ],
+    "difficulty": 2,
+    "category": "isolation",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      10,
+      14
+    ],
+    "rest_sec": 60,
+    "home_alt": "Bicep Curl",
+    "instructions": "Lie face-down on incline bench, curl dumbbells. Arms hang vertical \u2014 maximises peak contraction.",
+    "calories_per_set": 9,
+    "joint_friendly": true
+  },
+  {
+    "id": "AR008",
+    "name": "Preacher Curl",
+    "muscle": "biceps",
+    "rotation_group": null,
+    "secondary": [],
+    "equipment": [
+      "gym"
+    ],
+    "difficulty": 2,
+    "category": "isolation",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      10,
+      14
+    ],
+    "rest_sec": 60,
+    "home_alt": "Bicep Curl",
+    "instructions": "Upper arms on preacher pad, curl to chin. Eliminates momentum and isolates lower bicep.",
+    "calories_per_set": 9,
+    "joint_friendly": true
+  },
+  {
+    "id": "AR009",
+    "name": "Cable Curl",
+    "muscle": "biceps",
+    "rotation_group": null,
+    "secondary": [],
+    "equipment": [
+      "gym"
+    ],
+    "difficulty": 1,
+    "category": "isolation",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      12,
+      15
+    ],
+    "rest_sec": 60,
+    "home_alt": "Bicep Curl",
+    "instructions": "Low cable with bar or rope. Constant tension through full range unlike dumbbells.",
+    "calories_per_set": 8,
+    "joint_friendly": true
+  },
+  {
+    "id": "AR010",
+    "name": "Cross Body Curl",
+    "muscle": "biceps",
+    "rotation_group": null,
+    "secondary": [
+      "forearms"
+    ],
+    "equipment": [
+      "dumbbells",
+      "gym"
+    ],
+    "difficulty": 1,
+    "category": "isolation",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      10,
+      15
+    ],
+    "rest_sec": 45,
+    "home_alt": "Hammer Curl",
+    "instructions": "Curl dumbbell across body toward opposite shoulder. Brachialis and brachioradialis emphasis.",
+    "calories_per_set": 8,
+    "joint_friendly": true
+  },
+  {
+    "id": "AR011",
+    "name": "Incline Curl",
+    "muscle": "biceps",
+    "rotation_group": null,
+    "secondary": [],
+    "equipment": [
+      "dumbbells",
+      "gym"
+    ],
+    "difficulty": 2,
+    "category": "isolation",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      10,
+      14
+    ],
+    "rest_sec": 60,
+    "home_alt": "Bicep Curl",
+    "instructions": "Seated on incline bench, arms hang behind body \u2014 extreme long-head stretch. Curl up slowly.",
+    "calories_per_set": 9,
+    "joint_friendly": true
+  },
+  {
+    "id": "AR012",
+    "name": "Skull Crusher",
+    "muscle": "triceps",
+    "rotation_group": null,
+    "secondary": [],
+    "equipment": [
+      "dumbbells",
+      "gym"
+    ],
+    "difficulty": 2,
+    "category": "isolation",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      10,
+      14
+    ],
+    "rest_sec": 60,
+    "home_alt": "Overhead Tricep Extension",
+    "instructions": "Lie flat, lower bar/dumbbells to forehead by bending only at elbow, extend back up.",
+    "calories_per_set": 10,
+    "joint_friendly": true
+  },
+  {
+    "id": "AR013",
+    "name": "Close Grip Bench Press",
+    "muscle": "triceps",
+    "rotation_group": null,
+    "secondary": [
+      "chest"
+    ],
+    "equipment": [
+      "gym"
+    ],
+    "difficulty": 3,
+    "category": "compound",
+    "sets_range": [
+      4,
+      5
+    ],
+    "reps_range": [
+      6,
+      10
+    ],
+    "rest_sec": 90,
+    "home_alt": "Diamond Push-Up",
+    "instructions": "Hands shoulder-width on bar, elbows close to body, lower to chest and press. Strong tricep builder.",
+    "calories_per_set": 13,
+    "joint_friendly": false
+  },
+  {
+    "id": "AR014",
+    "name": "Cable Kickback",
+    "muscle": "triceps",
+    "rotation_group": null,
+    "secondary": [],
+    "equipment": [
+      "gym"
+    ],
+    "difficulty": 1,
+    "category": "isolation",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      12,
+      16
+    ],
+    "rest_sec": 45,
+    "home_alt": "Tricep Dip",
+    "instructions": "Hinge forward, upper arm parallel to floor, extend forearm backward to lockout. Constant tension.",
+    "calories_per_set": 7,
     "joint_friendly": true
   },
   {
@@ -1301,7 +2567,7 @@
     ],
     "rest_sec": 45,
     "home_alt": "Plank",
-    "instructions": "Forearms on floor, body straight line, hold. Reps = seconds.",
+    "instructions": "Forearms on floor, body straight line, breathe normally, squeeze everything. Reps = seconds.",
     "calories_per_set": 7,
     "joint_friendly": true
   },
@@ -1329,7 +2595,7 @@
     ],
     "rest_sec": 45,
     "home_alt": "Plank",
-    "instructions": "Side-lying, forearm on floor, hips raised, hold. Reps = seconds.",
+    "instructions": "Forearm on floor, stack feet, raise hips. Oblique anti-lateral-flexion. Hold steady. Reps = seconds.",
     "calories_per_set": 6,
     "joint_friendly": true
   },
@@ -1355,7 +2621,7 @@
     ],
     "rest_sec": 45,
     "home_alt": "Plank",
-    "instructions": "Lie on back, hands behind head, crunch up \u2014 do not pull neck.",
+    "instructions": "Lie on back, hands lightly behind head, crunch upper body up. Do NOT pull on neck.",
     "calories_per_set": 7,
     "joint_friendly": true
   },
@@ -1383,7 +2649,7 @@
     ],
     "rest_sec": 45,
     "home_alt": "Crunches",
-    "instructions": "Alternate elbow to opposite knee in cycling motion.",
+    "instructions": "Alternate elbow to opposite knee in a cycling motion. Keep lower back pressed to floor.",
     "calories_per_set": 9,
     "joint_friendly": true
   },
@@ -1409,7 +2675,7 @@
     ],
     "rest_sec": 45,
     "home_alt": "Crunches",
-    "instructions": "Lie flat, keep legs straight, raise to 90 degrees and lower slowly.",
+    "instructions": "Lie flat, keep legs straight, raise to 90 degrees, lower slowly without touching floor.",
     "calories_per_set": 9,
     "joint_friendly": true
   },
@@ -1438,7 +2704,7 @@
     ],
     "rest_sec": 45,
     "home_alt": "Plank",
-    "instructions": "High plank, drive knees to chest alternately, fast.",
+    "instructions": "High plank, drive alternating knees to chest rapidly. Keep hips low and stable.",
     "calories_per_set": 12,
     "joint_friendly": false
   },
@@ -1467,7 +2733,7 @@
     ],
     "rest_sec": 45,
     "home_alt": "Bicycle Crunch",
-    "instructions": "Seated, lean back 45 degrees, rotate torso side to side.",
+    "instructions": "Seated, lean back 45 degrees, rotate torso fully side to side. Add weight for more challenge.",
     "calories_per_set": 10,
     "joint_friendly": true
   },
@@ -1495,7 +2761,7 @@
     ],
     "rest_sec": 45,
     "home_alt": "Bird-Dog",
-    "instructions": "Lie on back, extend opposite arm and leg while keeping lower back flat.",
+    "instructions": "Lie on back, arms up, knees 90 degrees. Extend opposite arm and leg without letting lower back lift.",
     "calories_per_set": 7,
     "joint_friendly": true
   },
@@ -1521,9 +2787,174 @@
     ],
     "rest_sec": 60,
     "home_alt": "Leg Raise",
-    "instructions": "Hang from bar, raise knees to chest, lower slowly.",
+    "instructions": "Hang from bar, draw knees to chest, lower with control. Do not swing.",
     "calories_per_set": 10,
     "joint_friendly": true
+  },
+  {
+    "id": "CO010",
+    "name": "Cable Crunch",
+    "muscle": "core",
+    "rotation_group": null,
+    "secondary": [],
+    "equipment": [
+      "gym"
+    ],
+    "difficulty": 2,
+    "category": "isolation",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      12,
+      18
+    ],
+    "rest_sec": 45,
+    "home_alt": "Crunches",
+    "instructions": "Kneel below cable, rope behind head, crunch elbows to knees against resistance. Round the spine.",
+    "calories_per_set": 9,
+    "joint_friendly": true
+  },
+  {
+    "id": "CO011",
+    "name": "Dragon Flag",
+    "muscle": "core",
+    "rotation_group": null,
+    "secondary": [
+      "back",
+      "shoulders"
+    ],
+    "equipment": [
+      "none",
+      "bodyweight",
+      "gym"
+    ],
+    "difficulty": 3,
+    "category": "compound",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      4,
+      8
+    ],
+    "rest_sec": 90,
+    "home_alt": "Leg Raise",
+    "instructions": "Hold bench behind head, lower body straight from shoulders like a plank. Do not let hips sag.",
+    "calories_per_set": 14,
+    "joint_friendly": false
+  },
+  {
+    "id": "CO012",
+    "name": "Hollow Body Hold",
+    "muscle": "core",
+    "rotation_group": null,
+    "secondary": [
+      "back"
+    ],
+    "equipment": [
+      "none",
+      "bodyweight"
+    ],
+    "difficulty": 2,
+    "category": "isometric",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      20,
+      40
+    ],
+    "rest_sec": 45,
+    "home_alt": "Plank",
+    "instructions": "Lie on back, press lower back to floor, arms overhead, legs straight slightly off floor. Hold. Reps = seconds.",
+    "calories_per_set": 8,
+    "joint_friendly": true
+  },
+  {
+    "id": "CO013",
+    "name": "V-Up",
+    "muscle": "core",
+    "rotation_group": null,
+    "secondary": [],
+    "equipment": [
+      "none",
+      "bodyweight"
+    ],
+    "difficulty": 2,
+    "category": "isolation",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      10,
+      18
+    ],
+    "rest_sec": 45,
+    "home_alt": "Leg Raise",
+    "instructions": "Lie flat, raise arms and legs simultaneously to meet in the middle, lower with control.",
+    "calories_per_set": 10,
+    "joint_friendly": true
+  },
+  {
+    "id": "CO014",
+    "name": "Pallof Press",
+    "muscle": "core",
+    "rotation_group": null,
+    "secondary": [
+      "obliques"
+    ],
+    "equipment": [
+      "gym"
+    ],
+    "difficulty": 2,
+    "category": "isometric",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      10,
+      15
+    ],
+    "rest_sec": 45,
+    "home_alt": "Plank",
+    "instructions": "Stand sideways to cable, press handle straight out from chest and hold. Resists rotation. Functional.",
+    "calories_per_set": 8,
+    "joint_friendly": true
+  },
+  {
+    "id": "CO015",
+    "name": "Windshield Wiper",
+    "muscle": "core",
+    "rotation_group": null,
+    "secondary": [
+      "obliques",
+      "back"
+    ],
+    "equipment": [
+      "pullup_bar",
+      "gym"
+    ],
+    "difficulty": 3,
+    "category": "isolation",
+    "sets_range": [
+      3,
+      4
+    ],
+    "reps_range": [
+      8,
+      14
+    ],
+    "rest_sec": 60,
+    "home_alt": "Russian Twist",
+    "instructions": "Hang from bar, raise legs to 90 degrees, rotate legs side to side like wipers. Extremely difficult.",
+    "calories_per_set": 13,
+    "joint_friendly": false
   },
   {
     "id": "CA001",
@@ -1552,7 +2983,7 @@
     ],
     "rest_sec": 60,
     "home_alt": "Squat Thrust",
-    "instructions": "Squat, kick feet back, push-up, jump back, jump up with arms overhead.",
+    "instructions": "Squat, kick back, push-up, jump feet back in, jump up with arms overhead. One fluid movement.",
     "calories_per_set": 18,
     "joint_friendly": false
   },
@@ -1581,7 +3012,7 @@
     ],
     "rest_sec": 30,
     "home_alt": "Step Jack",
-    "instructions": "Jump feet out while raising arms overhead, return.",
+    "instructions": "Jump feet out while raising arms overhead, return. Classic warm-up and conditioning.",
     "calories_per_set": 10,
     "joint_friendly": false
   },
@@ -1609,7 +3040,7 @@
     ],
     "rest_sec": 45,
     "home_alt": "Marching in Place",
-    "instructions": "Run in place, driving knees to hip height.",
+    "instructions": "Run in place driving knees above hip height. Pump arms for full cardiovascular demand.",
     "calories_per_set": 13,
     "joint_friendly": false
   },
@@ -1639,7 +3070,7 @@
     ],
     "rest_sec": 90,
     "home_alt": "Jump Squat",
-    "instructions": "Stand before box, jump with two feet, land softly.",
+    "instructions": "Stand before box, athletic stance, swing arms, jump and land softly with bent knees. Step back down.",
     "calories_per_set": 16,
     "joint_friendly": false
   },
@@ -1669,9 +3100,154 @@
     ],
     "rest_sec": 60,
     "home_alt": "Mountain Climber",
-    "instructions": "On hands and feet, crawl forward keeping back flat. Reps = steps.",
+    "instructions": "On hands and feet, knees hover 2 inches from floor, crawl forward keeping back flat. Reps = steps.",
     "calories_per_set": 14,
     "joint_friendly": false
+  },
+  {
+    "id": "CA006",
+    "name": "Battle Ropes",
+    "muscle": "full_body",
+    "rotation_group": null,
+    "secondary": [
+      "shoulders",
+      "arms",
+      "core"
+    ],
+    "equipment": [
+      "gym"
+    ],
+    "difficulty": 2,
+    "category": "compound",
+    "sets_range": [
+      3,
+      5
+    ],
+    "reps_range": [
+      20,
+      40
+    ],
+    "rest_sec": 60,
+    "home_alt": "Mountain Climber",
+    "instructions": "Hold one end of each rope, create alternating or simultaneous waves. 20-40 second bursts.",
+    "calories_per_set": 17,
+    "joint_friendly": true
+  },
+  {
+    "id": "CA007",
+    "name": "Jump Rope",
+    "muscle": "full_body",
+    "rotation_group": null,
+    "secondary": [
+      "calves",
+      "shoulders"
+    ],
+    "equipment": [
+      "none",
+      "bodyweight",
+      "gym"
+    ],
+    "difficulty": 1,
+    "category": "compound",
+    "sets_range": [
+      3,
+      5
+    ],
+    "reps_range": [
+      30,
+      60
+    ],
+    "rest_sec": 60,
+    "home_alt": "Jumping Jacks",
+    "instructions": "Basic bounce or double under. Land on balls of feet, light and rhythmic. Reps = seconds.",
+    "calories_per_set": 15,
+    "joint_friendly": false
+  },
+  {
+    "id": "CA008",
+    "name": "Sprint Interval",
+    "muscle": "legs",
+    "rotation_group": null,
+    "secondary": [
+      "core",
+      "full_body"
+    ],
+    "equipment": [
+      "none",
+      "bodyweight"
+    ],
+    "difficulty": 3,
+    "category": "compound",
+    "sets_range": [
+      4,
+      8
+    ],
+    "reps_range": [
+      20,
+      40
+    ],
+    "rest_sec": 90,
+    "home_alt": "High Knees",
+    "instructions": "All-out sprint for 20-40m or 20-40 seconds, walk back to recover fully. Maximum effort every rep.",
+    "calories_per_set": 22,
+    "joint_friendly": false
+  },
+  {
+    "id": "CA009",
+    "name": "Rowing Machine",
+    "muscle": "back",
+    "rotation_group": null,
+    "secondary": [
+      "legs",
+      "arms",
+      "core"
+    ],
+    "equipment": [
+      "gym"
+    ],
+    "difficulty": 2,
+    "category": "compound",
+    "sets_range": [
+      3,
+      5
+    ],
+    "reps_range": [
+      30,
+      60
+    ],
+    "rest_sec": 60,
+    "home_alt": "Inverted Row",
+    "instructions": "Drive with legs first, then lean back and pull handle to lower chest. 60% legs 40% arms. Reps = seconds.",
+    "calories_per_set": 16,
+    "joint_friendly": true
+  },
+  {
+    "id": "CA010",
+    "name": "Stair Climber",
+    "muscle": "legs",
+    "rotation_group": null,
+    "secondary": [
+      "glutes",
+      "core"
+    ],
+    "equipment": [
+      "gym"
+    ],
+    "difficulty": 1,
+    "category": "compound",
+    "sets_range": [
+      3,
+      5
+    ],
+    "reps_range": [
+      60,
+      180
+    ],
+    "rest_sec": 60,
+    "home_alt": "Step-Up",
+    "instructions": "Steady pace on machine, full step down each time. Do not lean on handles. Reps = seconds.",
+    "calories_per_set": 14,
+    "joint_friendly": true
   },
   {
     "id": "LI001",
@@ -1697,7 +3273,7 @@
     ],
     "rest_sec": 60,
     "home_alt": "Wall Sit",
-    "instructions": "Stand before chair, sit slowly, stand back up using leg strength.",
+    "instructions": "Stand before chair, sit down slowly, stand back up using leg strength. No hands.",
     "calories_per_set": 7,
     "joint_friendly": true
   },
@@ -1725,7 +3301,7 @@
     ],
     "rest_sec": 45,
     "home_alt": "Glute Bridge",
-    "instructions": "Hold wall for balance, raise one leg out to the side.",
+    "instructions": "Hold wall or chair for balance, raise one leg out to the side slowly, lower with control.",
     "calories_per_set": 5,
     "joint_friendly": true
   },
@@ -1754,7 +3330,7 @@
     ],
     "rest_sec": 45,
     "home_alt": "Push-Up",
-    "instructions": "Stand arm's length from wall, push against wall.",
+    "instructions": "Stand arm's length from wall, push against wall. Easiest upper body push variation.",
     "calories_per_set": 5,
     "joint_friendly": true
   },
@@ -1779,7 +3355,7 @@
     ],
     "rest_sec": 45,
     "home_alt": "Bicep Curl",
-    "instructions": "Seated on chair, curl dumbbells \u2014 removes lower back stress.",
+    "instructions": "Seated on chair, curl dumbbells. Removes all lower back stress \u2014 ideal for back injury.",
     "calories_per_set": 7,
     "joint_friendly": true
   },
@@ -1807,7 +3383,7 @@
     ],
     "rest_sec": 30,
     "home_alt": "Calf Raise",
-    "instructions": "Hold wall, rise slowly on toes, lower down.",
+    "instructions": "Hold wall, rise slowly on toes, hold 1 second, lower with control through full range.",
     "calories_per_set": 5,
     "joint_friendly": true
   },
@@ -1832,7 +3408,7 @@
     ],
     "rest_sec": 60,
     "home_alt": "Chair Squat",
-    "instructions": "Seated, extend one or both legs until straight, lower slowly.",
+    "instructions": "Seated on machine, extend legs until straight, lower with control. Safe knee strengthening.",
     "calories_per_set": 7,
     "joint_friendly": true
   }

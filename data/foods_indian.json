@@ -21,8 +21,8 @@
     "serving_unit": "g",
     "serving_name": "1 bowl",
     "tags": [
-      "quick",
-      "light"
+      "light",
+      "quick"
     ]
   },
   {
@@ -70,9 +70,9 @@
     "serving_unit": "g",
     "serving_name": "4 idlis",
     "tags": [
+      "light",
       "low_cal",
-      "probiotic",
-      "light"
+      "probiotic"
     ]
   },
   {
@@ -118,8 +118,8 @@
     "serving_unit": "g",
     "serving_name": "1 masala dosa",
     "tags": [
-      "spicy",
-      "filling"
+      "filling",
+      "spicy"
     ]
   },
   {
@@ -187,9 +187,9 @@
     "serving_unit": "g",
     "serving_name": "1 bowl",
     "tags": [
+      "healthy",
       "high_fiber",
-      "quick",
-      "healthy"
+      "quick"
     ]
   },
   {
@@ -284,8 +284,8 @@
     "serving_unit": "g",
     "serving_name": "2 chillas",
     "tags": [
-      "high_protein",
-      "healthy"
+      "healthy",
+      "high_protein"
     ]
   },
   {
@@ -335,6 +335,381 @@
     ]
   },
   {
+    "id": "BF015",
+    "name": "Egg White Omelette",
+    "category": "breakfast",
+    "region": [
+      "all"
+    ],
+    "diet_types": [
+      "eggetarian",
+      "non_veg"
+    ],
+    "cal_per_100g": 52,
+    "protein": 11,
+    "carbs": 1,
+    "fat": 0.5,
+    "serving_size": 180,
+    "serving_unit": "g",
+    "serving_name": "4 egg white omelette",
+    "tags": [
+      "gym_food",
+      "high_protein",
+      "low_fat",
+      "quick"
+    ]
+  },
+  {
+    "id": "BF016",
+    "name": "Quinoa Porridge",
+    "category": "breakfast",
+    "region": [
+      "all"
+    ],
+    "diet_types": [
+      "veg",
+      "vegan"
+    ],
+    "cal_per_100g": 120,
+    "protein": 4.5,
+    "carbs": 20,
+    "fat": 2,
+    "serving_size": 200,
+    "serving_unit": "g",
+    "serving_name": "1 bowl cooked",
+    "tags": [
+      "healthy",
+      "high_fiber",
+      "high_protein",
+      "slow_carb"
+    ]
+  },
+  {
+    "id": "BF017",
+    "name": "Chia Seed Pudding",
+    "category": "breakfast",
+    "region": [
+      "all"
+    ],
+    "diet_types": [
+      "veg",
+      "vegan"
+    ],
+    "cal_per_100g": 145,
+    "protein": 5,
+    "carbs": 15,
+    "fat": 8,
+    "serving_size": 200,
+    "serving_unit": "g",
+    "serving_name": "1 bowl",
+    "tags": [
+      "healthy_fat",
+      "high_fiber",
+      "omega3",
+      "prep_ahead"
+    ]
+  },
+  {
+    "id": "BF018",
+    "name": "Paneer Paratha",
+    "category": "breakfast",
+    "region": [
+      "north",
+      "punjab"
+    ],
+    "diet_types": [
+      "veg"
+    ],
+    "cal_per_100g": 310,
+    "protein": 12,
+    "carbs": 38,
+    "fat": 12,
+    "serving_size": 150,
+    "serving_unit": "g",
+    "serving_name": "2 paneer parathas",
+    "tags": [
+      "calcium",
+      "filling",
+      "high_protein"
+    ]
+  },
+  {
+    "id": "BF019",
+    "name": "Ragi Dosa",
+    "category": "breakfast",
+    "region": [
+      "south",
+      "all"
+    ],
+    "diet_types": [
+      "veg",
+      "vegan"
+    ],
+    "cal_per_100g": 140,
+    "protein": 3,
+    "carbs": 28,
+    "fat": 2.5,
+    "serving_size": 150,
+    "serving_unit": "g",
+    "serving_name": "2 ragi dosas",
+    "tags": [
+      "calcium",
+      "high_fiber",
+      "probiotic"
+    ]
+  },
+  {
+    "id": "BF020",
+    "name": "Pesarattu",
+    "category": "breakfast",
+    "region": [
+      "south",
+      "all"
+    ],
+    "diet_types": [
+      "veg",
+      "vegan"
+    ],
+    "cal_per_100g": 160,
+    "protein": 9,
+    "carbs": 25,
+    "fat": 3,
+    "serving_size": 150,
+    "serving_unit": "g",
+    "serving_name": "2 pesarattu",
+    "tags": [
+      "filling",
+      "high_protein",
+      "probiotic"
+    ]
+  },
+  {
+    "id": "BF021",
+    "name": "Millet Upma",
+    "category": "breakfast",
+    "region": [
+      "south",
+      "all"
+    ],
+    "diet_types": [
+      "veg",
+      "vegan"
+    ],
+    "cal_per_100g": 130,
+    "protein": 3.5,
+    "carbs": 26,
+    "fat": 2,
+    "serving_size": 150,
+    "serving_unit": "g",
+    "serving_name": "1 bowl",
+    "tags": [
+      "healthy",
+      "high_fiber",
+      "light"
+    ]
+  },
+  {
+    "id": "BF022",
+    "name": "Oats Chilla",
+    "category": "breakfast",
+    "region": [
+      "all"
+    ],
+    "diet_types": [
+      "veg",
+      "vegan"
+    ],
+    "cal_per_100g": 155,
+    "protein": 6.5,
+    "carbs": 24,
+    "fat": 3.5,
+    "serving_size": 150,
+    "serving_unit": "g",
+    "serving_name": "2 chillas",
+    "tags": [
+      "healthy",
+      "high_protein",
+      "quick"
+    ]
+  },
+  {
+    "id": "BF023",
+    "name": "Sprouts Salad",
+    "category": "breakfast",
+    "region": [
+      "all"
+    ],
+    "diet_types": [
+      "veg",
+      "vegan",
+      "jain"
+    ],
+    "cal_per_100g": 65,
+    "protein": 5,
+    "carbs": 10,
+    "fat": 0.5,
+    "serving_size": 150,
+    "serving_unit": "g",
+    "serving_name": "1 bowl",
+    "tags": [
+      "detox",
+      "high_protein",
+      "low_cal",
+      "superfood"
+    ]
+  },
+  {
+    "id": "BF024",
+    "name": "Fruit Smoothie Bowl",
+    "category": "breakfast",
+    "region": [
+      "all"
+    ],
+    "diet_types": [
+      "veg",
+      "vegan",
+      "jain"
+    ],
+    "cal_per_100g": 80,
+    "protein": 2,
+    "carbs": 18,
+    "fat": 1,
+    "serving_size": 250,
+    "serving_unit": "g",
+    "serving_name": "1 bowl",
+    "tags": [
+      "antioxidant",
+      "energy",
+      "light",
+      "vitamins"
+    ]
+  },
+  {
+    "id": "BF025",
+    "name": "Whole Wheat Toast with Eggs",
+    "category": "breakfast",
+    "region": [
+      "all"
+    ],
+    "diet_types": [
+      "eggetarian",
+      "non_veg"
+    ],
+    "cal_per_100g": 195,
+    "protein": 12,
+    "carbs": 26,
+    "fat": 6,
+    "serving_size": 180,
+    "serving_unit": "g",
+    "serving_name": "2 slices + 2 eggs",
+    "tags": [
+      "balanced",
+      "gym_food",
+      "high_protein",
+      "quick"
+    ]
+  },
+  {
+    "id": "BF026",
+    "name": "Methi Paratha",
+    "category": "breakfast",
+    "region": [
+      "north",
+      "punjab",
+      "all"
+    ],
+    "diet_types": [
+      "veg"
+    ],
+    "cal_per_100g": 285,
+    "protein": 8,
+    "carbs": 44,
+    "fat": 9,
+    "serving_size": 120,
+    "serving_unit": "g",
+    "serving_name": "2 methi parathas",
+    "tags": [
+      "filling",
+      "healthy",
+      "iron_rich"
+    ]
+  },
+  {
+    "id": "BF027",
+    "name": "Suji Halwa",
+    "category": "breakfast",
+    "region": [
+      "north",
+      "all"
+    ],
+    "diet_types": [
+      "veg"
+    ],
+    "cal_per_100g": 250,
+    "protein": 4,
+    "carbs": 40,
+    "fat": 9,
+    "serving_size": 150,
+    "serving_unit": "g",
+    "serving_name": "1 small bowl",
+    "tags": [
+      "energy",
+      "sweet",
+      "traditional"
+    ]
+  },
+  {
+    "id": "BF028",
+    "name": "Bread Upma",
+    "category": "breakfast",
+    "region": [
+      "south",
+      "all"
+    ],
+    "diet_types": [
+      "veg",
+      "vegan"
+    ],
+    "cal_per_100g": 150,
+    "protein": 4,
+    "carbs": 26,
+    "fat": 4.5,
+    "serving_size": 150,
+    "serving_unit": "g",
+    "serving_name": "1 bowl",
+    "tags": [
+      "affordable",
+      "light",
+      "quick"
+    ]
+  },
+  {
+    "id": "BF029",
+    "name": "Akki Roti",
+    "category": "breakfast",
+    "region": [
+      "south",
+      "all"
+    ],
+    "diet_types": [
+      "veg",
+      "vegan",
+      "jain"
+    ],
+    "cal_per_100g": 240,
+    "protein": 4,
+    "carbs": 48,
+    "fat": 3,
+    "serving_size": 120,
+    "serving_unit": "g",
+    "serving_name": "2 akki rotis",
+    "tags": [
+      "gluten_free",
+      "light",
+      "traditional"
+    ]
+  },
+  {
     "id": "LU001",
     "name": "Dal Tadka",
     "category": "lunch",
@@ -355,9 +730,9 @@
     "serving_unit": "g",
     "serving_name": "1 katori",
     "tags": [
-      "protein_rich",
       "filling",
-      "high_protein"
+      "high_protein",
+      "protein_rich"
     ]
   },
   {
@@ -404,8 +779,8 @@
     "serving_unit": "g",
     "serving_name": "1 katori",
     "tags": [
-      "spicy",
-      "high_protein"
+      "high_protein",
+      "spicy"
     ]
   },
   {
@@ -427,8 +802,8 @@
     "serving_unit": "g",
     "serving_name": "1 katori",
     "tags": [
-      "high_protein",
-      "calcium"
+      "calcium",
+      "high_protein"
     ]
   },
   {
@@ -450,9 +825,9 @@
     "serving_unit": "g",
     "serving_name": "1 katori",
     "tags": [
-      "protein_rich",
+      "creamy",
       "high_protein",
-      "creamy"
+      "protein_rich"
     ]
   },
   {
@@ -475,8 +850,8 @@
     "serving_unit": "g",
     "serving_name": "1 bowl",
     "tags": [
-      "probiotic",
-      "low_cal"
+      "low_cal",
+      "probiotic"
     ]
   },
   {
@@ -497,8 +872,8 @@
     "serving_unit": "g",
     "serving_name": "1 katori",
     "tags": [
-      "spicy",
-      "high_protein"
+      "high_protein",
+      "spicy"
     ]
   },
   {
@@ -519,8 +894,8 @@
     "serving_unit": "g",
     "serving_name": "150g portion",
     "tags": [
-      "high_protein",
       "gym_food",
+      "high_protein",
       "low_fat"
     ]
   },
@@ -543,8 +918,8 @@
     "serving_unit": "g",
     "serving_name": "2 eggs in curry",
     "tags": [
-      "spicy",
-      "high_protein"
+      "high_protein",
+      "spicy"
     ]
   },
   {
@@ -591,8 +966,8 @@
     "serving_unit": "g",
     "serving_name": "1 small katori",
     "tags": [
-      "high_fiber",
-      "healthier"
+      "healthier",
+      "high_fiber"
     ]
   },
   {
@@ -641,8 +1016,9 @@
     "serving_unit": "g",
     "serving_name": "2 medium rotis",
     "tags": [
+      "healthy",
       "high_fiber",
-      "healthy"
+      "high_protein"
     ]
   },
   {
@@ -664,8 +1040,8 @@
     "serving_unit": "g",
     "serving_name": "1 bowl",
     "tags": [
-      "probiotic",
-      "light"
+      "light",
+      "probiotic"
     ]
   },
   {
@@ -688,9 +1064,392 @@
     "serving_unit": "g",
     "serving_name": "1 bowl",
     "tags": [
-      "light",
       "balanced",
-      "comfort_food"
+      "comfort_food",
+      "light"
+    ]
+  },
+  {
+    "id": "LU016",
+    "name": "Soya Chunks Curry",
+    "category": "lunch",
+    "region": [
+      "all"
+    ],
+    "diet_types": [
+      "veg",
+      "vegan"
+    ],
+    "cal_per_100g": 140,
+    "protein": 16,
+    "carbs": 12,
+    "fat": 3,
+    "serving_size": 200,
+    "serving_unit": "g",
+    "serving_name": "1 katori",
+    "tags": [
+      "filling",
+      "high_protein",
+      "vegan_protein"
+    ]
+  },
+  {
+    "id": "LU017",
+    "name": "Tofu Bhurji",
+    "category": "lunch",
+    "region": [
+      "all"
+    ],
+    "diet_types": [
+      "veg",
+      "vegan"
+    ],
+    "cal_per_100g": 120,
+    "protein": 10,
+    "carbs": 5,
+    "fat": 7,
+    "serving_size": 180,
+    "serving_unit": "g",
+    "serving_name": "1 katori",
+    "tags": [
+      "high_protein",
+      "quick",
+      "vegan_protein"
+    ]
+  },
+  {
+    "id": "LU018",
+    "name": "Lentil Soup",
+    "category": "lunch",
+    "region": [
+      "all"
+    ],
+    "diet_types": [
+      "veg",
+      "vegan",
+      "jain"
+    ],
+    "cal_per_100g": 70,
+    "protein": 4.5,
+    "carbs": 10,
+    "fat": 1.5,
+    "serving_size": 250,
+    "serving_unit": "ml",
+    "serving_name": "1 bowl",
+    "tags": [
+      "high_protein",
+      "light",
+      "weight_loss"
+    ]
+  },
+  {
+    "id": "LU019",
+    "name": "Mung Bean Salad",
+    "category": "lunch",
+    "region": [
+      "all"
+    ],
+    "diet_types": [
+      "veg",
+      "vegan",
+      "jain"
+    ],
+    "cal_per_100g": 60,
+    "protein": 4.5,
+    "carbs": 9,
+    "fat": 0.5,
+    "serving_size": 200,
+    "serving_unit": "g",
+    "serving_name": "1 bowl",
+    "tags": [
+      "detox",
+      "high_protein",
+      "light",
+      "low_cal"
+    ]
+  },
+  {
+    "id": "LU020",
+    "name": "Jowar Roti",
+    "category": "lunch",
+    "region": [
+      "west",
+      "south",
+      "all"
+    ],
+    "diet_types": [
+      "veg",
+      "vegan",
+      "jain"
+    ],
+    "cal_per_100g": 260,
+    "protein": 8,
+    "carbs": 52,
+    "fat": 2.5,
+    "serving_size": 120,
+    "serving_unit": "g",
+    "serving_name": "2 jowar rotis",
+    "tags": [
+      "gluten_free",
+      "high_fiber",
+      "traditional"
+    ]
+  },
+  {
+    "id": "LU021",
+    "name": "Bajra Roti",
+    "category": "lunch",
+    "region": [
+      "west",
+      "north",
+      "all"
+    ],
+    "diet_types": [
+      "veg",
+      "vegan",
+      "jain"
+    ],
+    "cal_per_100g": 270,
+    "protein": 9,
+    "carbs": 50,
+    "fat": 4,
+    "serving_size": 120,
+    "serving_unit": "g",
+    "serving_name": "2 bajra rotis",
+    "tags": [
+      "gluten_free",
+      "high_fiber",
+      "iron_rich"
+    ]
+  },
+  {
+    "id": "LU022",
+    "name": "Chicken Biryani (Measured)",
+    "category": "lunch",
+    "region": [
+      "all"
+    ],
+    "diet_types": [
+      "non_veg"
+    ],
+    "cal_per_100g": 200,
+    "protein": 14,
+    "carbs": 26,
+    "fat": 5,
+    "serving_size": 200,
+    "serving_unit": "g",
+    "serving_name": "1 portion (200g)",
+    "tags": [
+      "balanced",
+      "high_protein",
+      "traditional"
+    ]
+  },
+  {
+    "id": "LU023",
+    "name": "Grilled Fish with Rice",
+    "category": "lunch",
+    "region": [
+      "east",
+      "south",
+      "coastal",
+      "all"
+    ],
+    "diet_types": [
+      "non_veg"
+    ],
+    "cal_per_100g": 170,
+    "protein": 16,
+    "carbs": 20,
+    "fat": 4,
+    "serving_size": 250,
+    "serving_unit": "g",
+    "serving_name": "1 fillet + rice",
+    "tags": [
+      "balanced",
+      "high_protein",
+      "omega3"
+    ]
+  },
+  {
+    "id": "LU024",
+    "name": "Toor Dal",
+    "category": "lunch",
+    "region": [
+      "west",
+      "south",
+      "all"
+    ],
+    "diet_types": [
+      "veg",
+      "vegan",
+      "jain"
+    ],
+    "cal_per_100g": 90,
+    "protein": 6,
+    "carbs": 14,
+    "fat": 1.5,
+    "serving_size": 200,
+    "serving_unit": "g",
+    "serving_name": "1 katori",
+    "tags": [
+      "filling",
+      "high_protein",
+      "protein_rich",
+      "traditional"
+    ]
+  },
+  {
+    "id": "LU025",
+    "name": "Masoor Dal",
+    "category": "lunch",
+    "region": [
+      "north",
+      "all"
+    ],
+    "diet_types": [
+      "veg",
+      "vegan",
+      "jain"
+    ],
+    "cal_per_100g": 85,
+    "protein": 6.5,
+    "carbs": 13,
+    "fat": 1,
+    "serving_size": 200,
+    "serving_unit": "g",
+    "serving_name": "1 katori",
+    "tags": [
+      "high_protein",
+      "iron_rich",
+      "light"
+    ]
+  },
+  {
+    "id": "LU026",
+    "name": "Methi Dal",
+    "category": "lunch",
+    "region": [
+      "north",
+      "west",
+      "all"
+    ],
+    "diet_types": [
+      "veg",
+      "vegan",
+      "jain"
+    ],
+    "cal_per_100g": 95,
+    "protein": 5.5,
+    "carbs": 13,
+    "fat": 2.5,
+    "serving_size": 200,
+    "serving_unit": "g",
+    "serving_name": "1 katori",
+    "tags": [
+      "bitter",
+      "high_protein",
+      "iron_rich",
+      "protein_rich"
+    ]
+  },
+  {
+    "id": "LU027",
+    "name": "Palak Dal",
+    "category": "lunch",
+    "region": [
+      "north",
+      "all"
+    ],
+    "diet_types": [
+      "veg",
+      "vegan",
+      "jain"
+    ],
+    "cal_per_100g": 90,
+    "protein": 6,
+    "carbs": 12,
+    "fat": 2,
+    "serving_size": 200,
+    "serving_unit": "g",
+    "serving_name": "1 katori",
+    "tags": [
+      "high_protein",
+      "iron_rich",
+      "nutrient_dense",
+      "protein_rich"
+    ]
+  },
+  {
+    "id": "LU028",
+    "name": "Chicken Keema",
+    "category": "lunch",
+    "region": [
+      "all"
+    ],
+    "diet_types": [
+      "non_veg"
+    ],
+    "cal_per_100g": 185,
+    "protein": 20,
+    "carbs": 4,
+    "fat": 10,
+    "serving_size": 150,
+    "serving_unit": "g",
+    "serving_name": "1 katori",
+    "tags": [
+      "gym_food",
+      "high_protein",
+      "spicy"
+    ]
+  },
+  {
+    "id": "LU029",
+    "name": "Egg Fried Rice (Measured)",
+    "category": "lunch",
+    "region": [
+      "all"
+    ],
+    "diet_types": [
+      "eggetarian",
+      "non_veg"
+    ],
+    "cal_per_100g": 180,
+    "protein": 8,
+    "carbs": 28,
+    "fat": 5,
+    "serving_size": 200,
+    "serving_unit": "g",
+    "serving_name": "1 bowl (200g)",
+    "tags": [
+      "balanced",
+      "filling",
+      "high_protein"
+    ]
+  },
+  {
+    "id": "LU030",
+    "name": "Black Bean Rice Bowl",
+    "category": "lunch",
+    "region": [
+      "all"
+    ],
+    "diet_types": [
+      "veg",
+      "vegan"
+    ],
+    "cal_per_100g": 130,
+    "protein": 7,
+    "carbs": 22,
+    "fat": 2,
+    "serving_size": 220,
+    "serving_unit": "g",
+    "serving_name": "1 bowl",
+    "tags": [
+      "balanced",
+      "high_fiber",
+      "high_protein",
+      "vegan_protein"
     ]
   },
   {
@@ -712,6 +1471,7 @@
     "serving_unit": "g",
     "serving_name": "1 katori",
     "tags": [
+      "calcium",
       "high_protein",
       "iron_rich"
     ]
@@ -735,9 +1495,9 @@
     "serving_unit": "g",
     "serving_name": "150g",
     "tags": [
-      "high_protein",
       "grilled",
-      "gym_food"
+      "gym_food",
+      "high_protein"
     ]
   },
   {
@@ -747,6 +1507,7 @@
     "region": [
       "east",
       "south",
+      "coastal",
       "all"
     ],
     "diet_types": [
@@ -830,10 +1591,9 @@
     "serving_unit": "ml",
     "serving_name": "1 bowl soup",
     "tags": [
-      "protein_rich",
       "high_protein",
-      "weight_loss",
-      "light"
+      "light",
+      "weight_loss"
     ]
   },
   {
@@ -855,8 +1615,9 @@
     "serving_name": "1 bowl",
     "tags": [
       "high_protein",
-      "weight_loss",
-      "light"
+      "light",
+      "recovery",
+      "weight_loss"
     ]
   },
   {
@@ -879,8 +1640,8 @@
     "serving_unit": "g",
     "serving_name": "1 katori",
     "tags": [
-      "light",
       "fiber_rich",
+      "light",
       "low_cal"
     ]
   },
@@ -904,6 +1665,7 @@
     "serving_unit": "g",
     "serving_name": "1 katori",
     "tags": [
+      "antioxidant",
       "light",
       "low_cal"
     ]
@@ -926,9 +1688,263 @@
     "serving_unit": "g",
     "serving_name": "1 bowl",
     "tags": [
-      "high_protein",
       "gym_food",
+      "high_protein",
+      "low_cal",
+      "omega3"
+    ]
+  },
+  {
+    "id": "DI011",
+    "name": "Grilled Paneer Salad",
+    "category": "dinner",
+    "region": [
+      "all"
+    ],
+    "diet_types": [
+      "veg"
+    ],
+    "cal_per_100g": 120,
+    "protein": 10,
+    "carbs": 5,
+    "fat": 8,
+    "serving_size": 200,
+    "serving_unit": "g",
+    "serving_name": "1 bowl",
+    "tags": [
+      "calcium",
+      "gym_food",
+      "high_protein",
+      "light"
+    ]
+  },
+  {
+    "id": "DI012",
+    "name": "Methi Chicken",
+    "category": "dinner",
+    "region": [
+      "north",
+      "all"
+    ],
+    "diet_types": [
+      "non_veg"
+    ],
+    "cal_per_100g": 170,
+    "protein": 20,
+    "carbs": 5,
+    "fat": 8,
+    "serving_size": 180,
+    "serving_unit": "g",
+    "serving_name": "1 katori",
+    "tags": [
+      "high_protein",
+      "iron_rich",
+      "spicy"
+    ]
+  },
+  {
+    "id": "DI013",
+    "name": "Egg Drop Soup",
+    "category": "dinner",
+    "region": [
+      "all"
+    ],
+    "diet_types": [
+      "eggetarian",
+      "non_veg"
+    ],
+    "cal_per_100g": 40,
+    "protein": 4,
+    "carbs": 3,
+    "fat": 1.5,
+    "serving_size": 300,
+    "serving_unit": "ml",
+    "serving_name": "1 bowl",
+    "tags": [
+      "high_protein",
+      "light",
+      "low_cal",
+      "weight_loss"
+    ]
+  },
+  {
+    "id": "DI014",
+    "name": "Lentil Salad",
+    "category": "dinner",
+    "region": [
+      "all"
+    ],
+    "diet_types": [
+      "veg",
+      "vegan",
+      "jain"
+    ],
+    "cal_per_100g": 80,
+    "protein": 5.5,
+    "carbs": 12,
+    "fat": 1.5,
+    "serving_size": 200,
+    "serving_unit": "g",
+    "serving_name": "1 bowl",
+    "tags": [
+      "detox",
+      "high_fiber",
+      "high_protein",
+      "light"
+    ]
+  },
+  {
+    "id": "DI015",
+    "name": "Stir Fried Tofu",
+    "category": "dinner",
+    "region": [
+      "all"
+    ],
+    "diet_types": [
+      "veg",
+      "vegan"
+    ],
+    "cal_per_100g": 110,
+    "protein": 9,
+    "carbs": 4,
+    "fat": 7,
+    "serving_size": 180,
+    "serving_unit": "g",
+    "serving_name": "1 portion",
+    "tags": [
+      "gym_food",
+      "high_protein",
+      "quick",
+      "vegan_protein"
+    ]
+  },
+  {
+    "id": "DI016",
+    "name": "Baked Fish",
+    "category": "dinner",
+    "region": [
+      "east",
+      "south",
+      "coastal",
+      "all"
+    ],
+    "diet_types": [
+      "non_veg"
+    ],
+    "cal_per_100g": 130,
+    "protein": 22,
+    "carbs": 0,
+    "fat": 4,
+    "serving_size": 180,
+    "serving_unit": "g",
+    "serving_name": "1 fillet (180g)",
+    "tags": [
+      "gym_food",
+      "high_protein",
+      "low_cal",
+      "omega3"
+    ]
+  },
+  {
+    "id": "DI017",
+    "name": "Mushroom Curry",
+    "category": "dinner",
+    "region": [
+      "all"
+    ],
+    "diet_types": [
+      "veg",
+      "vegan",
+      "jain"
+    ],
+    "cal_per_100g": 80,
+    "protein": 3.5,
+    "carbs": 8,
+    "fat": 4.5,
+    "serving_size": 180,
+    "serving_unit": "g",
+    "serving_name": "1 katori",
+    "tags": [
+      "antioxidant",
+      "light",
       "low_cal"
+    ]
+  },
+  {
+    "id": "DI018",
+    "name": "Spinach Soup",
+    "category": "dinner",
+    "region": [
+      "all"
+    ],
+    "diet_types": [
+      "veg",
+      "vegan",
+      "jain"
+    ],
+    "cal_per_100g": 35,
+    "protein": 2.5,
+    "carbs": 4,
+    "fat": 1,
+    "serving_size": 300,
+    "serving_unit": "ml",
+    "serving_name": "1 bowl",
+    "tags": [
+      "iron_rich",
+      "light",
+      "low_cal",
+      "weight_loss"
+    ]
+  },
+  {
+    "id": "DI019",
+    "name": "Broccoli Sabzi",
+    "category": "dinner",
+    "region": [
+      "all"
+    ],
+    "diet_types": [
+      "veg",
+      "vegan",
+      "jain"
+    ],
+    "cal_per_100g": 50,
+    "protein": 3.5,
+    "carbs": 6,
+    "fat": 2,
+    "serving_size": 180,
+    "serving_unit": "g",
+    "serving_name": "1 katori",
+    "tags": [
+      "antioxidant",
+      "high_fiber",
+      "light",
+      "low_cal"
+    ]
+  },
+  {
+    "id": "DI020",
+    "name": "Soya Keema",
+    "category": "dinner",
+    "region": [
+      "all"
+    ],
+    "diet_types": [
+      "veg",
+      "vegan"
+    ],
+    "cal_per_100g": 130,
+    "protein": 14,
+    "carbs": 10,
+    "fat": 4,
+    "serving_size": 180,
+    "serving_unit": "g",
+    "serving_name": "1 katori",
+    "tags": [
+      "gym_food",
+      "high_protein",
+      "spicy",
+      "vegan_protein"
     ]
   },
   {
@@ -951,8 +1967,10 @@
     "serving_unit": "g",
     "serving_name": "handful (30g)",
     "tags": [
+      "gym_snack",
       "high_fiber",
-      "gym_snack"
+      "high_protein",
+      "portable"
     ]
   },
   {
@@ -975,8 +1993,9 @@
     "serving_unit": "g",
     "serving_name": "1 small bowl",
     "tags": [
-      "superfood",
-      "low_cal"
+      "high_protein",
+      "low_cal",
+      "superfood"
     ]
   },
   {
@@ -999,6 +2018,7 @@
     "serving_name": "1 banana + 1 tbsp PB",
     "tags": [
       "energy",
+      "portable",
       "pre_workout"
     ]
   },
@@ -1020,8 +2040,9 @@
     "serving_unit": "g",
     "serving_name": "80g cubes",
     "tags": [
-      "high_protein",
-      "gym_snack"
+      "calcium",
+      "gym_snack",
+      "high_protein"
     ]
   },
   {
@@ -1030,6 +2051,7 @@
     "category": "snack",
     "region": [
       "south",
+      "coastal",
       "all"
     ],
     "diet_types": [
@@ -1046,9 +2068,10 @@
     "serving_unit": "ml",
     "serving_name": "1 glass",
     "tags": [
+      "electrolytes",
+      "fasting_food",
       "hydration",
-      "post_workout",
-      "fasting_food"
+      "post_workout"
     ]
   },
   {
@@ -1072,9 +2095,10 @@
     "serving_unit": "g",
     "serving_name": "small handful",
     "tags": [
+      "energy_dense",
       "fasting_food",
       "healthy_fat",
-      "energy_dense"
+      "portable"
     ]
   },
   {
@@ -1096,9 +2120,10 @@
     "serving_unit": "ml",
     "serving_name": "1 glass",
     "tags": [
+      "digestive",
       "fasting_food",
-      "probiotic",
-      "low_cal"
+      "low_cal",
+      "probiotic"
     ]
   },
   {
@@ -1123,8 +2148,9 @@
     "serving_unit": "g",
     "serving_name": "1 small bowl",
     "tags": [
+      "fasting_food",
       "healthy_carb",
-      "fasting_food"
+      "pre_workout"
     ]
   },
   {
@@ -1145,9 +2171,10 @@
     "serving_unit": "g",
     "serving_name": "1 scoop (35g)",
     "tags": [
+      "gym_food",
       "high_protein",
       "post_workout",
-      "gym_food"
+      "supplement"
     ]
   },
   {
@@ -1172,8 +2199,266 @@
     "serving_name": "1 mixed fruit bowl",
     "tags": [
       "fasting_food",
-      "vitamins",
-      "light"
+      "hydrating",
+      "light",
+      "vitamins"
+    ]
+  },
+  {
+    "id": "SN011",
+    "name": "Boiled Chana Chaat",
+    "category": "snack",
+    "region": [
+      "north",
+      "all"
+    ],
+    "diet_types": [
+      "veg",
+      "vegan",
+      "jain"
+    ],
+    "cal_per_100g": 160,
+    "protein": 8,
+    "carbs": 26,
+    "fat": 2.5,
+    "serving_size": 120,
+    "serving_unit": "g",
+    "serving_name": "1 small bowl",
+    "tags": [
+      "high_fiber",
+      "high_protein",
+      "portable",
+      "spicy"
+    ]
+  },
+  {
+    "id": "SN012",
+    "name": "Peanut Chikki",
+    "category": "snack",
+    "region": [
+      "west",
+      "all"
+    ],
+    "diet_types": [
+      "veg",
+      "vegan"
+    ],
+    "cal_per_100g": 450,
+    "protein": 12,
+    "carbs": 52,
+    "fat": 22,
+    "serving_size": 40,
+    "serving_unit": "g",
+    "serving_name": "2 pieces",
+    "tags": [
+      "energy_dense",
+      "portable",
+      "traditional"
+    ]
+  },
+  {
+    "id": "SN013",
+    "name": "Hummus with Vegetables",
+    "category": "snack",
+    "region": [
+      "all"
+    ],
+    "diet_types": [
+      "veg",
+      "vegan"
+    ],
+    "cal_per_100g": 160,
+    "protein": 5,
+    "carbs": 14,
+    "fat": 9,
+    "serving_size": 150,
+    "serving_unit": "g",
+    "serving_name": "4 tbsp hummus + veggies",
+    "tags": [
+      "filling",
+      "healthy_fat",
+      "high_fiber"
+    ]
+  },
+  {
+    "id": "SN014",
+    "name": "Cheese Cubes",
+    "category": "snack",
+    "region": [
+      "all"
+    ],
+    "diet_types": [
+      "veg"
+    ],
+    "cal_per_100g": 400,
+    "protein": 22,
+    "carbs": 2,
+    "fat": 33,
+    "serving_size": 50,
+    "serving_unit": "g",
+    "serving_name": "2 cubes (50g)",
+    "tags": [
+      "calcium",
+      "high_protein",
+      "keto_friendly",
+      "portable"
+    ]
+  },
+  {
+    "id": "SN015",
+    "name": "Almonds",
+    "category": "snack",
+    "region": [
+      "all"
+    ],
+    "diet_types": [
+      "veg",
+      "vegan",
+      "jain",
+      "fasting"
+    ],
+    "cal_per_100g": 580,
+    "protein": 21,
+    "carbs": 22,
+    "fat": 50,
+    "serving_size": 25,
+    "serving_unit": "g",
+    "serving_name": "small handful (25g)",
+    "tags": [
+      "fasting_food",
+      "healthy_fat",
+      "portable",
+      "vitamin_e"
+    ]
+  },
+  {
+    "id": "SN016",
+    "name": "Edamame",
+    "category": "snack",
+    "region": [
+      "all"
+    ],
+    "diet_types": [
+      "veg",
+      "vegan"
+    ],
+    "cal_per_100g": 120,
+    "protein": 12,
+    "carbs": 9,
+    "fat": 5,
+    "serving_size": 100,
+    "serving_unit": "g",
+    "serving_name": "1 small bowl",
+    "tags": [
+      "gym_snack",
+      "high_protein",
+      "low_cal",
+      "vegan_protein"
+    ]
+  },
+  {
+    "id": "SN017",
+    "name": "Protein Bar",
+    "category": "snack",
+    "region": [
+      "all"
+    ],
+    "diet_types": [
+      "veg"
+    ],
+    "cal_per_100g": 350,
+    "protein": 22,
+    "carbs": 38,
+    "fat": 9,
+    "serving_size": 60,
+    "serving_unit": "g",
+    "serving_name": "1 bar (60g)",
+    "tags": [
+      "gym_snack",
+      "high_protein",
+      "portable",
+      "post_workout",
+      "supplement"
+    ]
+  },
+  {
+    "id": "SN018",
+    "name": "Hard Boiled Egg (Single)",
+    "category": "snack",
+    "region": [
+      "all"
+    ],
+    "diet_types": [
+      "eggetarian",
+      "non_veg"
+    ],
+    "cal_per_100g": 155,
+    "protein": 13,
+    "carbs": 1,
+    "fat": 11,
+    "serving_size": 60,
+    "serving_unit": "g",
+    "serving_name": "1 boiled egg",
+    "tags": [
+      "gym_snack",
+      "high_protein",
+      "portable",
+      "quick"
+    ]
+  },
+  {
+    "id": "SN019",
+    "name": "Cucumber with Peanut Butter",
+    "category": "snack",
+    "region": [
+      "all"
+    ],
+    "diet_types": [
+      "veg",
+      "vegan",
+      "jain"
+    ],
+    "cal_per_100g": 95,
+    "protein": 3,
+    "carbs": 8,
+    "fat": 6,
+    "serving_size": 180,
+    "serving_unit": "g",
+    "serving_name": "1 cucumber + 1 tbsp PB",
+    "tags": [
+      "healthy_fat",
+      "hydrating",
+      "light",
+      "low_cal"
+    ]
+  },
+  {
+    "id": "SN020",
+    "name": "Roasted Makhana",
+    "category": "snack",
+    "region": [
+      "north",
+      "all"
+    ],
+    "diet_types": [
+      "veg",
+      "vegan",
+      "jain",
+      "fasting"
+    ],
+    "cal_per_100g": 347,
+    "protein": 9,
+    "carbs": 76,
+    "fat": 0.1,
+    "serving_size": 40,
+    "serving_unit": "g",
+    "serving_name": "1 bowl (40g)",
+    "tags": [
+      "crunchy",
+      "fasting_food",
+      "light",
+      "low_fat",
+      "portable"
     ]
   },
   {
@@ -1198,8 +2483,8 @@
     "serving_unit": "g",
     "serving_name": "1 bowl",
     "tags": [
-      "fasting_food",
       "energy",
+      "fasting_food",
       "heavy"
     ]
   },
@@ -1224,8 +2509,9 @@
     "serving_unit": "g",
     "serving_name": "2 parathas",
     "tags": [
-      "filling",
-      "fasting_food"
+      "energy",
+      "fasting_food",
+      "filling"
     ]
   },
   {
@@ -1249,8 +2535,8 @@
     "serving_unit": "g",
     "serving_name": "1 bowl",
     "tags": [
-      "filling",
       "fasting_food",
+      "filling",
       "light"
     ]
   },
@@ -1276,7 +2562,8 @@
     "serving_name": "1 katori",
     "tags": [
       "fasting_food",
-      "light"
+      "light",
+      "quick"
     ]
   },
   {
@@ -1299,8 +2586,9 @@
     "serving_unit": "g",
     "serving_name": "150g",
     "tags": [
-      "high_protein",
-      "fasting_food"
+      "fasting_food",
+      "grilled",
+      "high_protein"
     ]
   },
   {
@@ -1324,8 +2612,10 @@
     "serving_unit": "g",
     "serving_name": "handful",
     "tags": [
+      "crunchy",
       "fasting_food",
-      "crunchy"
+      "light",
+      "portable"
     ]
   },
   {
@@ -1348,6 +2638,7 @@
     "serving_unit": "g",
     "serving_name": "1 bowl",
     "tags": [
+      "energy",
       "fasting_food",
       "sweet"
     ]
@@ -1372,8 +2663,9 @@
     "serving_unit": "g",
     "serving_name": "2 ladoos",
     "tags": [
+      "energy_dense",
       "fasting_food",
-      "energy_dense"
+      "sweet"
     ]
   },
   {
@@ -1398,7 +2690,9 @@
     "serving_unit": "g",
     "serving_name": "1 katori",
     "tags": [
+      "cooling",
       "fasting_food",
+      "light",
       "low_cal"
     ]
   },
@@ -1423,8 +2717,10 @@
     "serving_unit": "g",
     "serving_name": "1 bowl",
     "tags": [
+      "energy",
+      "fasting_food",
       "filling",
-      "fasting_food"
+      "sweet"
     ]
   }
 ]
