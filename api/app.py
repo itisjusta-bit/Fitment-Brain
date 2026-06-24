@@ -10,10 +10,6 @@ batch, or the app directly for the fallback/injury paths) is responsible
 for reading state from Supabase and passing it in, then writing the
 response back to Supabase.
 
-This statelessness is deliberate: Railway can restart, scale to zero, or
-redeploy at any time with zero risk of losing user history, because
-Railway never owned that history in the first place.
-
 Endpoints:
   POST /api/v2/protocol/generate   -> full day (workout + diet + coach tip)
   POST /api/v2/workout/regenerate  -> workout ONLY (used by the injury button)
@@ -23,7 +19,7 @@ Endpoints:
 """
 import os, sys, json, requests
 from flask import Flask, request, jsonify
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, BASE)
@@ -41,6 +37,8 @@ REQUIRED_USER_FIELDS = [
 ]
 
 CRON_SECRET = "my_super_secret_cron_key_123"
+# Explicitly define Indian Standard Time (UTC + 5:30)
+IST = timezone(timedelta(hours=5, minutes=30))
 
 
 def _err(msg, code=400):
@@ -165,7 +163,7 @@ def diet_generate():
 def run_nightly_generation():
     """
     Automated batch processing route. Iterates over active users, 
-    calculates progression metrics, generates next logical splits, 
+    evaluates discipline streaks, generates next logical splits, 
     and saves directly back to the cloud storage layer.
     """
     auth_header = request.headers.get('Authorization')
@@ -185,7 +183,11 @@ def run_nightly_generation():
         "Prefer": "return=representation"
     }
 
-    today_str = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    # FIX: Calculate dates using explicit IST time to beat the Midnight Timezone Trap
+    ist_now = datetime.now(IST)
+    today_str = ist_now.strftime("%Y-%m-%d")
+    yesterday_str = (ist_now - timedelta(days=1)).strftime("%Y-%m-%d")
+
     processed_count = 0
     errors = []
 
@@ -203,6 +205,56 @@ def run_nightly_generation():
             continue
 
         try:
+            # ─── STREAK SYSTEM JUDGE (SCORE > 40 EVALUATION) ───
+            yesterday_score = 0
+            try:
+                log_res = requests.get(
+                    f"{sb_url}/rest/v1/daily_logs?user_id=eq.{user_id}&log_date=eq.{yesterday_str}",
+                    headers=headers
+                )
+                if log_res.ok:
+                    logs = log_res.json()
+                    if logs and len(logs) > 0:
+                        yesterday_score = float(logs[0].get('score', 0))
+            except Exception as e:
+                errors.append(f"User {user_id} score evaluation lookup failed: {str(e)}")
+
+            current_streak = 0
+            streak_exists = False
+            try:
+                streak_res = requests.get(
+                    f"{sb_url}/rest/v1/streaks?user_id=eq.{user_id}",
+                    headers=headers
+                )
+                if streak_res.ok:
+                    streaks = streak_res.json()
+                    if streaks and len(streaks) > 0:
+                        current_streak = int(streaks[0].get('current_streak', 0))
+                        streak_exists = True
+            except Exception as e:
+                errors.append(f"User {user_id} streak extraction failed: {str(e)}")
+
+            # Evaluate performance against target threshold
+            if yesterday_score > 40:
+                new_streak = current_streak + 1
+            else:
+                new_streak = 0
+
+            # Commit updated score validation record to the cloud database
+            try:
+                streak_payload = {
+                    "user_id": user_id,
+                    "current_streak": new_streak,
+                    "last_active_date": yesterday_str
+                }
+                if streak_exists:
+                    requests.patch(f"{sb_url}/rest/v1/streaks?user_id=eq.{user_id}", headers=headers, json=streak_payload)
+                else:
+                    requests.post(f"{sb_url}/rest/v1/streaks", headers=headers, json=streak_payload)
+            except Exception as e:
+                errors.append(f"User {user_id} streak database sync failed: {str(e)}")
+            
+            # ─── PROTOCOL GENERATION ENGINE ───
             recent_res = requests.get(
                 f"{sb_url}/rest/v1/user_protocols?user_id=eq.{user_id}&order=generated_at.desc&limit=1",
                 headers=headers
@@ -257,7 +309,7 @@ def run_nightly_generation():
             coach_ctx = {
                 'profile': profile_data,
                 'injuries': user_payload['active_injuries'],
-                'current_streak': int(user.get('streak', 0)),
+                'current_streak': new_streak,  # Passes the newly judged streak value
                 'is_first_day': False
             }
             coach_tip_data = generate_coach_tip(coach_ctx)
